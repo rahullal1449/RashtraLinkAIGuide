@@ -107,7 +107,7 @@ RashtraLinkAIGuide/
 Clone the repository and install dependencies for both client and server:
 
 ```bash
-git clone https://github.com/CyberrahulStack1449/RashtraLinkAIGuide.git
+git clone https://github.com/rahullal1449/RashtraLinkAIGuide.git
 cd RashtraLinkAIGuide
 npm install
 ```
