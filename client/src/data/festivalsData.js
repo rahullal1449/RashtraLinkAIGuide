@@ -14,7 +14,7 @@ export const festivalsData = [
     description: 'An extraordinary five-day festival commemorating the victory of Goddess Durga over the buffalo demon Mahishasura, symbolizing the triumph of good over evil. In Kolkata and across Bengal, thousands of colossal temporary artistic pavilions (pandals) turn the cities into open-air public art galleries.',
     culturalSignificance: 'Inscribed in 2021 on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity, celebrating art, music, communal solidarity, and secular inclusion.',
     traditions: ['Pandal hopping across neighborhoods', 'Dhunuchi dance to the beats of Dhak drums', 'Sindoor Khela by married women on Dashami', 'Immersion of clay idols in the Hooghly river'],
-    imageUrl: 'https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/বাগবাজার_সার্বজনীন_দুর্গোৎসব_২০১৮.jpg?width=1200',
     sources: [{ title: 'UNESCO Intangible Cultural Heritage - Durga Puja in Kolkata', url: 'https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703', publisher: 'UNESCO' }],
   },
   {
@@ -27,7 +27,7 @@ export const festivalsData = [
     description: 'The premier harvest and cultural festival of Kerala, celebrated over ten days to welcome the mythical, benevolent King Mahabali who visits his subjects once each year.',
     culturalSignificance: 'Transcends religion and caste boundaries across Kerala, symbolizing equality, prosperity, agricultural harvest, and cultural reunion.',
     traditions: ['Pookkalam (intricate floral floor carpets)', 'Onasadya (grand 26-dish feast served on plantain leaves)', 'Vallam Kali (spectacular snake boat races)', 'Pulikali (tiger body-painting folk dance)'],
-    imageUrl: 'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Onapookkalam.jpg?width=1200',
     sources: [{ title: 'Kerala Tourism - Onam Festival', url: 'https://www.keralatourism.org/onam', publisher: 'Kerala Tourism' }],
   },
   {
@@ -40,7 +40,7 @@ export const festivalsData = [
     description: 'Called the "Festival of Festivals", held annually at the Naga Heritage Village in Kisama near Kohima. Unites all 16 major indigenous tribes of Nagaland to display their warrior dances, traditional morungs, attire, crafts, and food.',
     culturalSignificance: 'Named after the revered Indian Hornbill bird, it preserves and revitalizes indigenous Naga cultural heritage and promotes intercultural tourism.',
     traditions: ['Tribal warrior dance performances', 'Traditional indigenous wrestling', 'Chilli eating competition featuring Naga King Chilli', 'Hornbill International Rock Music Festival'],
-    imageUrl: 'https://images.unsplash.com/photo-1596401057633-54a8fe8ef647?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hornbill_Festival,Nagaland.jpg?width=1200',
     sources: [{ title: 'Nagaland Tourism - Hornbill Festival', url: 'https://tourism.nagaland.gov.in', publisher: 'Department of Tourism, Nagaland' }],
   },
   {
@@ -53,7 +53,7 @@ export const festivalsData = [
     description: 'A 10-day extravaganza celebrating the birth of Lord Ganesha, the remover of obstacles. Homes and grand public pandals install clay idols of Ganesha, culminating in massive immersion processions (Visarjan) accompanied by rhythmic Dhol-Tasha drumming.',
     culturalSignificance: 'Transformed by freedom fighter Lokmanya Bal Gangadhar Tilak in 1893 from a private household rite into a patriotic public festival to foster unity during the British colonial period.',
     traditions: ['Installation of clay idols (Prana Pratishtha)', 'Daily offerings of Modak sweets', 'Dhol Tasha percussion troupes', 'Anant Chaturdashi Visarjan in the Arabian Sea at Girgaon Chowpatty'],
-    imageUrl: 'https://images.unsplash.com/photo-1567157577867-05ccb1388e66?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ganesh_pundal.jpg?width=1200',
     sources: [{ title: 'Incredible India - Ganesh Chaturthi', url: 'https://www.incredibleindia.org', publisher: 'Ministry of Tourism' }],
   },
   {
@@ -66,7 +66,7 @@ export const festivalsData = [
     description: 'A joyous four-day Tamil harvest festival celebrating the Sun God (Surya) and farm animals for a bountiful agricultural cycle, marked by boiling newly harvested rice and milk in earthen pots until it overflows (Pongal-o-Pongal!).',
     culturalSignificance: 'Reverence for nature, sun, rain, and livestock; Bhogi (cleansing old possessions), Surya Pongal, Maattu Pongal (honouring cattle), and Kaanum Pongal (family outings).',
     traditions: ['Cooking sweet Chakkara Pongal outdoors', 'Drawing elaborate Kolam rice-powder artworks', 'Decorating and worshipping cattle', 'Traditional Jallikattu events in rural Madurai'],
-    imageUrl: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pongal_fest.jpg?width=1200',
     sources: [{ title: 'Tamil Nadu Tourism - Pongal', url: 'https://www.tamilnadutourism.tn.gov.in', publisher: 'Department of Tourism, TN' }],
   },
   {
@@ -79,7 +79,7 @@ export const festivalsData = [
     description: 'The most cheerful of the three Bihu festivals of Assam, celebrating the arrival of spring and the commencement of the agricultural seeding season with energetic dance, music, and feasting.',
     culturalSignificance: 'Represents renewal of life and fertility; brings together all communities of the Brahmaputra Valley through secular festivities.',
     traditions: ['Goru Bihu (bathing and honoring cattle with herbs)', 'Bihu dance with Dhol drums, Pepa buffalo horn flute, and Tokari', 'Weaving and gifting traditional cotton Gamosa scarves', 'Preparing Pitha and Laru sweets'],
-    imageUrl: 'https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bihu_dance_হুঁচৰি.jpg?width=1200',
     sources: [{ title: 'Assam State Portal - Festivals', url: 'https://assam.gov.in', publisher: 'Govt of Assam' }],
   },
   {
@@ -92,7 +92,7 @@ export const festivalsData = [
     description: 'One of the world’s largest livestock fairs held on the edge of the Thar Desert beside the holy Pushkar Lake, drawing tens of thousands of traders, adorned camels, musicians, and pilgrims.',
     culturalSignificance: 'Combines commercial pastoral camel trading with holy pilgrimage to the rare Brahma Temple and sacred baths in Pushkar Lake during full moon.',
     traditions: ['Camel decoration competitions with colorful saddles and jewelry', 'Rajasthani folk music performances by Langas and Manganiyars', 'Moustache competitions and bridal dress contests', 'Hot air ballooning over the desert sand dunes'],
-    imageUrl: 'https://images.unsplash.com/photo-1599818816943-8555e7144bf3?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/(A)_Camel_Pushkar_fair.jpg?width=1200',
     sources: [{ title: 'Rajasthan Tourism - Pushkar Fair', url: 'https://www.tourism.rajasthan.gov.in', publisher: 'Department of Tourism, Rajasthan' }],
   },
   {
@@ -105,7 +105,7 @@ export const festivalsData = [
     description: 'An ancient Vedic sun worship festival dedicated to the Sun God Surya and Chhathi Maiya, observed with 36 hours of rigorous waterless fasting, holy river baths, and evening and morning offerings of arghya.',
     culturalSignificance: 'Remarkable for its environmental purity, strict egalitarian community discipline, absence of priest intermediaries, and reverence for both the setting sun and rising sun.',
     traditions: ['Nahay-Khay holy bath', 'Kharna evening milk-and-jaggery kheer offering', 'Sanjhiya Arghya offered to setting sun while standing waist-deep in river water', 'Bhorwa Arghya offered to the rising sun'],
-    imageUrl: 'https://images.unsplash.com/photo-1605379399642-870262d3d051?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/JanakpurChhathParvaFestival.jpg?width=1200',
     sources: [{ title: 'Bihar Tourism - Chhath Puja', url: 'https://tourism.bihar.gov.in', publisher: 'Department of Tourism, Bihar' }],
   },
   {
@@ -118,7 +118,7 @@ export const festivalsData = [
     description: 'The world’s longest dance festival lasting nine consecutive nights, dedicated to Goddess Shakti in her nine divine manifestations. Millions gather in circular formations to perform Garba and Dandiya Raas to rhythmic folk percussion.',
     culturalSignificance: 'Symbol of community devotion, feminine divine power, and artistic synchronization across generations.',
     traditions: ['Circular Garba dancing around the sacred clay pot lamp (Garbha Deep)', 'Playing Dandiya with carved wooden sticks', 'Wearing colorful Chaniya Choli with mirrorwork and Kediya attire', 'Late night fasting and distributing Prasad'],
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Shardiya_Navratri_Festival_in_Pune_2020.jpg?width=1200',
     sources: [{ title: 'Gujarat Tourism - Vibrant Navratri', url: 'https://www.gujarattourism.com', publisher: 'Gujarat Tourism' }],
   },
   {
@@ -131,7 +131,7 @@ export const festivalsData = [
     description: 'Major agricultural spring harvest festival across Punjab marking the ripening of winter Rabi crops, as well as the founding anniversary of the Khalsa Panth by the tenth Sikh Guru, Guru Gobind Singh Ji in 1699.',
     culturalSignificance: 'Celebrates bounty, brotherhood, martial courage, and spiritual renewal with lively Bhangra and Giddha folk dances to the beat of Dhol.',
     traditions: ['Nagar Kirtan religious processions led by Panj Pyare', 'Energetic Bhangra and Giddha performances in mustard fields', 'Community service in Gurdwara Langar kitchens', 'Aahar fairs with traditional wrestling bouts (Dangal)'],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bhangra-dance.jpg?width=1200',
     sources: [{ title: 'Punjab Tourism - Baisakhi Celebrations', url: 'https://punjabtourism.punjab.gov.in', publisher: 'Department of Tourism, Punjab' }],
   },
   {
@@ -144,7 +144,7 @@ export const festivalsData = [
     description: 'Held in the courtyard of Hemis Gompa, the wealthiest monastery in Ladakh, celebrating the birth anniversary of Guru Padmasambhava (Guru Rinpoche) who introduced Vajrayana Buddhism to the Himalayas.',
     culturalSignificance: 'Features the dramatic Cham masked dances performed by Lamas dressed in vibrant silk brocades and elaborate sacred masks depicting Buddhist deities and mythical guardians.',
     traditions: ['Sacred Cham masked dances accompanied by cymbals, long brass horns, and drums', 'Unfurling of the colossal centuries-old silk Thangka painting', 'Displaying Tibetan monastic handicrafts in local bazaars'],
-    imageUrl: 'https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hemis_Monastery_02.jpg?width=1200',
     sources: [{ title: 'Ladakh Tourism - Hemis Festival', url: 'https://ladakhtourism.gov.in', publisher: 'UT Administration of Ladakh' }],
   },
   {
@@ -157,7 +157,7 @@ export const festivalsData = [
     description: 'The monumental Chariot Festival where Lord Jagannath, his brother Balabhadra, and sister Subhadra emerge from their 12th-century sanctum in Puri and are pulled in massive hand-carved wooden chariots by millions of devotees to the Gundicha Temple.',
     culturalSignificance: 'One of the oldest continually celebrated religious festivals in human history, demonstrating universal accessibility where the deity comes out into the streets for all pilgrims without distinction.',
     traditions: ['Chera Panhara (the Gajapati King of Puri sweeps the chariot platforms with a golden broom)', 'Pulling the massive ropes of the Nandighosha chariot', 'Preparing and offering Mahaprasad to pilgrims'],
-    imageUrl: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rath_Yatra_Puri_07-11027.jpg?width=1200',
     sources: [{ title: 'Odisha Tourism - Puri Rath Yatra', url: 'https://odishatourism.gov.in', publisher: 'Department of Tourism, Odisha' }],
   },
   {
@@ -170,7 +170,7 @@ export const festivalsData = [
     description: 'A 17th-century week-long international festival celebrated at the Dhalpur Maidan in the Kullu Valley, bringing together over 200 village deities (Devtas) from surrounding mountain valleys on decorated palanquins.',
     culturalSignificance: 'Unlike elsewhere in India where Dussehra concludes after burning effigies of Ravana, Kullu Dussehra commences on Vijayadashami day with traditional pahadi music and assembly of deities.',
     traditions: ['Procession of Lord Raghunath’s wooden chariot pulled by thousands of pilgrims', 'Camp of over 200 village devtas with traditional Pahari brass trumpets (Karnal and Narsingha)', 'Nightly Himachali Nati community folk dances'],
-    imageUrl: 'https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Raghunath_Ji_and_Mata_Sita.jpg?width=1200',
     sources: [{ title: 'Himachal Tourism - Kullu Dussehra', url: 'https://himachaltourism.gov.in', publisher: 'Department of Tourism, HP' }],
   },
   {
@@ -183,7 +183,7 @@ export const festivalsData = [
     description: 'A celebrated national classical dance festival staged against the floodlit backdrop of the UNESCO World Heritage Khajuraho Western Group of Temples, showcasing Bharatnatyam, Kathak, Odissi, Kuchipudi, and Mohiniyattam.',
     culturalSignificance: 'Harmonizes classical Indian performing arts with 1,000-year-old Chandela stone sculptures that themselves depict celestial dancers (Apsaras).',
     traditions: ['Live twilight performances by India’s greatest classical dance exponents', 'Art and craft haat featuring indigenous Bundelkhandi terracottas', 'Interactive seminars on Indian aesthetics and choreography'],
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Shinjini_kathak_dance_indian_classical_khajuraho_festival.jpg?width=1200',
     sources: [{ title: 'Madhya Pradesh Tourism - Khajuraho Festival', url: 'https://www.mptourism.com', publisher: 'MP Tourism Board' }],
   },
   {
@@ -196,7 +196,7 @@ export const festivalsData = [
     description: 'An exuberant 4-day carnival introduced to Goa in the 18th century during Portuguese colonial rule, presided over by King Momo who decrees "Eat, drink, and make merry" before the austere season of Lent begins.',
     culturalSignificance: 'A unique blend of Lusitanian and Konkani cultural festivities with grand street parades, brass bands, dancers, and decorated floats.',
     traditions: ['Coronation and proclamation parade of King Momo', 'Grand float parades through Panaji, Margao, and Vasco da Gama', 'Traditional Red-and-Black street dance and masquerade balls', 'Savoring Bebinca and traditional Goan seafood delicacies'],
-    imageUrl: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Old_Goa,_Se_Cathedral,_Panoramic_view.jpg?width=1200',
     sources: [{ title: 'Goa Tourism - Carnival in Goa', url: 'https://goatourism.gov.in', publisher: 'Department of Tourism, Govt of Goa' }],
   },
   {
@@ -209,7 +209,7 @@ export const festivalsData = [
     description: 'Known as the "Mother of all Poorams", held at the Vadakkunnathan Temple grounds in Thrissur. Founded in 1798 by Raja Rama Varma (Sakthan Thampuran), uniting two rival temple groups in friendly cultural rivalry.',
     culturalSignificance: 'Features synchronized percussion orchestras (Ilanjithara Melam and Panchavadyam) and the breathtaking Kudamattom ceremony where decorated parasols are rapidly exchanged atop caparisoned elephants.',
     traditions: ['Ilanjithara Melam with over 250 traditional Chenda percussionists', 'Kudamattom competitive parasol exchange ceremony', 'Spectacular early morning fireworks display (Vedikkettu)'],
-    imageUrl: 'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kudamatom_at_thrissur_pooram_2013_7618.JPG?width=1200',
     sources: [{ title: 'Kerala Tourism - Thrissur Pooram', url: 'https://www.keralatourism.org/thrissur-pooram', publisher: 'Kerala Tourism' }],
   },
   {
@@ -222,7 +222,7 @@ export const festivalsData = [
     description: 'A floral festival celebrated exclusively by the women of Telangana during the monsoon retreat, building cone-shaped floral arrangements with wild seasonal flowers like Gunugu and Tangedu to worship the Mother Goddess.',
     culturalSignificance: 'Celebrates ecological balance, respect for indigenous flora, and womanhood; singing melodious folk songs in synchronised clapping circles.',
     traditions: ['Gathering wild indigenous seasonal blooms', 'Stacking concentric floral layers in brass plates (Taambalam)', 'Singing rhythmic Bathukamma folk songs in evening circles', 'Nimajjanam immersion of floral cones into local lakes and ponds'],
-    imageUrl: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/బతుకమ్మ.jpg?width=1200',
     sources: [{ title: 'Telangana Tourism - Bathukamma Festival', url: 'https://www.telanganatourism.gov.in', publisher: 'Telangana Tourism' }],
   },
   {
@@ -235,7 +235,7 @@ export const festivalsData = [
     description: 'The royal state festival (Nada Habba) of Karnataka celebrated for over 400 years, commemorating the victory of Goddess Chamundeshwari over the demon Mahishasura on Chamundi Hill.',
     culturalSignificance: 'The Mysore Palace is illuminated with nearly 100,000 light bulbs every evening, culminating in the historic Jumboo Savari procession.',
     traditions: ['Illumination of the Mysore Palace with thousands of bulbs', 'Jumboo Savari grand procession with Goddess Chamundeshwari idol carried in a 750 kg golden howdah', 'Torchlight parade and classical dance recitals at the Durbar Hall'],
-    imageUrl: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mysore_Palace_Dussera_(29633564994).jpg?width=1200',
     sources: [{ title: 'Karnataka Tourism - Mysore Dasara', url: 'https://karnatakatourism.org', publisher: 'Department of Tourism, Karnataka' }],
   },
   {
@@ -248,7 +248,7 @@ export const festivalsData = [
     description: 'The most popular agricultural festival of the Mizo people, celebrated after clearing bamboo forests for Jhum slash-and-burn farming, awaiting the spring rains with dance, singing, and feasting.',
     culturalSignificance: 'Fosters unity, forgiveness, and cultural pride among Mizo communities, featuring the world-famous Cheraw bamboo dance.',
     traditions: ['Cheraw bamboo dance where dancers step rhythmically between clapped bamboo poles', 'Chheihlam and Khuallam group folk dances in colorful Puanchei attire', 'Community feast serving traditional boiled pork and Bai stews'],
-    imageUrl: 'https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Chapchar_Kut_2023.jpg?width=1200',
     sources: [{ title: 'Mizoram Tourism - Chapchar Kut', url: 'https://tourism.mizoram.gov.in', publisher: 'Department of Tourism, Mizoram' }],
   },
   {
@@ -261,7 +261,7 @@ export const festivalsData = [
     description: 'Named after the endangered Sangai brow-antlered deer found exclusively at the Keibul Lamjao floating national park on Loktak Lake, this grand festival showcases Manipur’s rich martial arts, classical Raas Leela dance, and handicrafts.',
     culturalSignificance: 'Promotes tourism and conservation of Manipur’s natural ecology alongside its heritage of Sagol Kangjei (the original indigenous polo).',
     traditions: ['Manipuri Raas Leela classical dance recitals', 'Thang-Ta traditional sword and spear martial arts displays', 'Indigenous polo matches played on Manipuri mountain ponies', 'Exhibitions of Kauna water-reed craft and black pottery'],
-    imageUrl: 'https://images.unsplash.com/photo-1596401057633-54a8fe8ef647?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cervus_eldii4.jpg?width=1200',
     sources: [{ title: 'Manipur Tourism - Sangai Festival', url: 'https://manipurtourism.gov.in', publisher: 'Department of Tourism, Manipur' }],
   },
   {
@@ -274,7 +274,7 @@ export const festivalsData = [
     description: 'The premier harvest festival of the indigenous Garo tribe in the Garo Hills, paying homage to Misi Saljong, the Great Sun God of fertility and agriculture.',
     culturalSignificance: 'Famous for the 100 Drums performance where 100 male drummers beat long oval Dama drums in unison while lines of women dance rhythmically in colorful traditional Dakmanda attire with feather headbands.',
     traditions: ['Rhythmic 100 Dama drums ensemble in synchronized steps', 'Offering cooked rice and indigenous rice beer to the Sun God', 'Wearing colorful woven headbands adorned with hornbill feathers'],
-    imageUrl: 'https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wangala_drummer_of_garo_tribe.jpg?width=1200',
     sources: [{ title: 'Meghalaya Tourism - Wangala Festival', url: 'https://www.meghalayatourism.in', publisher: 'Department of Tourism, Meghalaya' }],
   },
   {
@@ -287,7 +287,7 @@ export const festivalsData = [
     description: 'An annual cultural extravaganza set amidst the golden dunes of the Thar Desert at Sam Sand Dunes and within the historic golden sandstone walls of Jaisalmer Fort.',
     culturalSignificance: 'Revives the vibrant desert folklore, ballads, and customs of western Rajasthan with camel polo, turban tying, and Manganiyar musicians.',
     traditions: ['Camel races, camel polo matches, and camel acrobatics', 'Turban-tying and longest moustache competitions', 'Moonlight folk music concerts under the desert stars with Sarangi and Khartal', 'Gair and Kalbelia snake-charmer dance recitals'],
-    imageUrl: 'https://images.unsplash.com/photo-1599818816943-8555e7144bf3?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Thar_Khuri.jpg?width=1200',
     sources: [{ title: 'Rajasthan Tourism - Desert Festival', url: 'https://www.tourism.rajasthan.gov.in', publisher: 'Department of Tourism, Rajasthan' }],
   },
   {
@@ -300,7 +300,7 @@ export const festivalsData = [
     description: 'The ancient national Festival of Lights celebrated across all Indian states, commemorating the triumph of light over darkness and knowledge over ignorance. In Ayodhya, millions of earthen lamps (Diyas) light the Saryu riverbanks.',
     culturalSignificance: 'Marks Lord Rama’s return to Ayodhya, Goddess Lakshmi’s blessings for prosperity, and Lord Krishna’s defeat of Narakasura in South India.',
     traditions: ['Lighting hundreds of terracotta oil lamps (Diyas)', 'Designing intricate colorful Rangoli at home thresholds', 'Lakshmi Puja for prosperity and fortune', 'Sharing traditional sweets like Kaju Katli, Ladoos, and Gujiya'],
-    imageUrl: 'https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/The_Rangoli_of_Lights.jpg?width=1200',
     sources: [{ title: 'Incredible India - Festival of Lights', url: 'https://www.incredibleindia.org', publisher: 'Ministry of Tourism, Govt of India' }],
   },
   {
@@ -313,7 +313,7 @@ export const festivalsData = [
     description: 'The joyful spring festival celebrating the arrival of spring, divine love, and the victory of devotion over evil (symbolized by the Holika bonfire). Celebrated with immense enthusiasm in Braj (Mathura, Vrindavan, and Barsana with Lathmar Holi).',
     culturalSignificance: 'Transcends social divides as participants play with fragrant herbal colors (Gulal), embrace friends and strangers alike, and welcome agricultural blossom.',
     traditions: ['Lighting Holika Dahan bonfires on the eve of Holi', 'Playing with vibrant Gulal and herbal water colors', 'Barsana Lathmar Holi with sticks and shields in Mathura', 'Savoring festive Gujiya pastries and Thandai drink'],
-    imageUrl: 'https://images.unsplash.com/photo-1576487247299-e22137953288?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/A_play_of_colors_then_a_dance_at_Holi_India.jpg?width=1200',
     sources: [{ title: 'UP Tourism - Braj Holi Celebrations', url: 'https://uptourism.gov.in', publisher: 'UP Tourism Department' }],
   },
   {
@@ -326,7 +326,7 @@ export const festivalsData = [
     description: 'A 7-day royal festival celebrated at the Chaturdasha Devata temple in Old Agartala, worshipping the Fourteen Dynastic Gods of Tripura to cleanse the Mother Earth after her annual agricultural cycle.',
     culturalSignificance: 'Unique synthesis of tribal indigenous animist rites with Vedic Brahminical traditions, attended by indigenous Tripuris and Bengalis alike.',
     traditions: ['Ritual bath of the 14 metal deity heads in the holy Howrah River', 'Chanting by the royal tribal priest (Chantai)', 'Grand week-long folk fair with Tripuri bamboo crafts and bamboo dance'],
-    imageUrl: 'https://images.unsplash.com/photo-1596401057633-54a8fe8ef647?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ujjayanta_palace_Tripura_State_Museum_Agartala_India.jpg?width=1200',
     sources: [{ title: 'Tripura Tourism - Kharchi Puja', url: 'https://tripuratourism.gov.in', publisher: 'Tripura Tourism' }],
   },
 ];

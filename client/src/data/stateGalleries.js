@@ -8,7 +8,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Tirumala Venkateswara Temple, Tirupati',
       caption: 'The ancient Dravidian shrine of Lord Venkateswara atop the sacred Seshachalam Hills.',
-      imageUrl: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tirumala_090615.jpg?width=1200',
     },
     {
       title: 'Araku Valley Coffee Plantations & Eastern Ghats',
@@ -35,7 +35,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Tawang Monastery (Galden Namgey Lhatse)',
       caption: 'Perched at 3,000 meters, India’s largest monastery founded in 1680 overlooking snow peaks.',
-      imageUrl: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/TawangMonastery.jpg?width=1200',
     },
     {
       title: 'Sela Pass & Frozen Lakes at 4,170m',
@@ -57,7 +57,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Kaziranga National Park & One-Horned Rhinoceros',
       caption: 'World Heritage floodplain holding the largest global population of the great Indian rhino.',
-      imageUrl: 'https://images.unsplash.com/photo-1575550959106-5a7defe28b56?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Beauty_of_Kaziranga_National_Park.jpg?width=1200',
     },
     {
       title: 'Mighty Brahmaputra River at Sunset',
@@ -79,17 +79,17 @@ export const STATE_GALLERIES = {
     {
       title: 'Mahabodhi Temple & Bodhi Tree, Bodh Gaya',
       caption: 'UNESCO World Heritage site where Gautama Buddha attained supreme enlightenment.',
-      imageUrl: 'https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mahabodhitemple.jpg?width=1200',
     },
     {
       title: 'Ruins of Ancient Nalanda Mahavihara',
       caption: 'The world’s earliest residential university that attracted scholars from China, Korea, and Tibet.',
-      imageUrl: 'https://images.unsplash.com/photo-1608958435020-e8a7109ba809?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg?width=1200',
     },
     {
       title: 'Chhath Puja Celebrations along the River Ganga',
       caption: 'Devotees offering Arghya to the setting and rising Sun God in sacred river waters.',
-      imageUrl: 'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/JanakpurChhathParvaFestival.jpg?width=1200',
     },
     {
       title: 'Madhubani Painting & Mithila Art Tradition',
@@ -101,7 +101,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Chitrakote Falls — The Niagara of India',
       caption: 'A 300-meter-wide horseshoe waterfall cascading dramatically over the Indravati River.',
-      imageUrl: 'https://images.unsplash.com/photo-1511185307590-3c29c11275ca?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bhoramdeo_Temple%2C_Kawardha.jpg?width=1200',
     },
     {
       title: 'Bastar Tribal Dussehra & Bell Metal Dhokra Art',
@@ -118,7 +118,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Basilica of Bom Jesus & Old Goa Churches',
       caption: '16th-century baroque architecture enshrining the sacred relics of St. Francis Xavier.',
-      imageUrl: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Old_Goa%2C_Se_Cathedral%2C_Panoramic_view.jpg?width=1200',
     },
     {
       title: 'Palolem Beach & Palm-Fringed Arabian Coast',
@@ -140,17 +140,17 @@ export const STATE_GALLERIES = {
     {
       title: 'White Desert of the Great Rann of Kutch',
       caption: 'The vast sparkling salt desert glistening under moonlit skies during the winter Rann Utsav.',
-      imageUrl: 'https://images.unsplash.com/photo-1609137144813-7d9921338f24?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rann_of_Kutch_-_White_Desert.jpg?width=1200',
     },
     {
       title: 'Statue of Unity, Kevadia',
       caption: 'At 182 meters, the world’s tallest statue dedicated to Iron Man Sardar Vallabhbhai Patel.',
-      imageUrl: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sardar_patel_%2528cropped%2529.jpg?width=1200',
     },
     {
       title: 'Rani ki Vav Stepwell, Patan',
       caption: 'Subterranean 11th-century stepwell adorned with over 500 principal sculptures of Lord Vishnu.',
-      imageUrl: 'https://images.unsplash.com/photo-1608958435020-e8a7109ba809?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rani_ki_vav_02.jpg?width=1200',
     },
     {
       title: 'Gir Forest National Park & Asiatic Lions',
@@ -167,7 +167,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Brahma Sarovar, Kurukshetra',
       caption: 'Ancient sacred water reservoir associated with the epic Mahabharata and solar eclipses.',
-      imageUrl: 'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cyber_City_View.jpg?width=1200',
     },
     {
       title: 'Sultanpur National Park & Migratory Birds',
@@ -194,7 +194,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Kalka-Shimla Mountain Heritage Toy Train',
       caption: 'UNESCO World Heritage railway climbing through 102 tunnels and pine-covered ridges.',
-      imageUrl: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kullu_Valley_near_Manali%2C_Himachal_Pradesh%2C_India.jpg?width=1200',
     },
     {
       title: 'Apple Orchards of Kinnaur & Sangla Valley',
@@ -223,12 +223,12 @@ export const STATE_GALLERIES = {
     {
       title: 'Stone Chariot & Monolithic Ruins, Hampi',
       caption: 'The grand capital of the Vijayanagara Empire standing along the Tungabhadra River.',
-      imageUrl: 'https://images.unsplash.com/photo-1620766182966-c6eb5ed2b788?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg?width=1200',
     },
     {
       title: 'Mysore Palace (Amba Vilas), Mysuru',
       caption: 'Indo-Saracenic royal palace glowing with 100,000 bulbs during the Dasara festival.',
-      imageUrl: 'https://images.unsplash.com/photo-1590766940554-634a7ed41450?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mysore_Palace_Dussera_%2829633564994%29.jpg?width=1200',
     },
     {
       title: 'Western Ghats & Coffee Estates of Coorg',
@@ -245,7 +245,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Alleppey Backwaters & Traditional Houseboats',
       caption: 'Serene palm-lined lagoons and thatched Kettuvallam houseboats gliding across Vembanad Lake.',
-      imageUrl: 'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Alappuzha_Boat_Beauty_W.jpg?width=1200',
     },
     {
       title: 'Munnar Rolling Tea Hills & Western Ghats',
@@ -267,12 +267,12 @@ export const STATE_GALLERIES = {
     {
       title: 'Kandariya Mahadeva Temple, Khajuraho',
       caption: 'Masterpiece of Nagara temple architecture adorned with expressive stone friezes.',
-      imageUrl: 'https://images.unsplash.com/photo-1622306757657-2e1189d53457?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/1_Khajuraho.jpg?width=1200',
     },
     {
       title: 'Great Sanchi Stupa & Ashokan Toranas',
       caption: 'India’s oldest stone structure commissioned by Emperor Ashoka in the 3rd century BCE.',
-      imageUrl: 'https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/1_Khajuraho.jpg?width=1200',
     },
     {
       title: 'Bandhavgarh & Kanha Tiger Reserves',
@@ -289,34 +289,34 @@ export const STATE_GALLERIES = {
     {
       title: 'Kailasa Monolithic Temple, Ellora Caves',
       caption: 'The world’s largest single monolithic rock excavation, carved top-to-bottom from basalt cliff.',
-      imageUrl: 'https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ajanta_%2863%29.jpg?width=1200',
     },
     {
       title: 'Gateway of India & Mumbai Harbour',
       caption: 'Iconic 1924 basalt arch monument overlooking the Arabian Sea and historic Taj Mahal Palace.',
-      imageUrl: 'https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mumbai_03-2016_30_Gateway_of_India.jpg?width=1200',
     },
     {
       title: 'Ajanta Ancient Buddhist Rock Caves',
       caption: '30 rock-cut cave monuments celebrated for 2nd-century BCE Jataka mural frescoes.',
-      imageUrl: 'https://images.unsplash.com/photo-1608958435020-e8a7109ba809?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ajanta_%2863%29.jpg?width=1200',
     },
     {
       title: 'Raigad Hill Fort — Capital of Shivaji Maharaj',
       caption: 'Impregnable Sahyadri mountain citadel where Chhatrapati Shivaji Maharaj was crowned in 1674.',
-      imageUrl: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Shivaji_British_Museum.jpg?width=1200',
     },
   ],
   'manipur': [
     {
       title: 'Loktak Lake & Floating Phumdis',
       caption: 'The largest freshwater lake in Northeast India, famed for round floating biomass islands.',
-      imageUrl: 'https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pumlenpat_Lake.jpg?width=1200',
     },
     {
       title: 'Keibul Lamjao Floating National Park',
       caption: 'The only floating national park on Earth, home to the endangered Sangai brow-antlered deer.',
-      imageUrl: 'https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cervus_eldii4.jpg?width=1200',
     },
     {
       title: 'Manipuri Classical Raas Leela Dance',
@@ -328,7 +328,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Double Decker Living Root Bridge, Nongriat',
       caption: 'Centuries-old bio-engineered aerial root suspension bridges crafted by indigenous Khasi tribes.',
-      imageUrl: 'https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Living_root_bridges%2C_Nongriat_village%2C_Meghalaya2.jpg?width=1200',
     },
     {
       title: 'Nohkalikai Falls, Cherrapunji',
@@ -338,7 +338,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Crystal Clear Umngot River, Dawki',
       caption: 'Boats appearing to float mid-air over transparent waters near the India-Bangladesh border.',
-      imageUrl: 'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Dawki_River%2C_Meghalaya%2C_India.jpg?width=1200',
     },
     {
       title: 'Rolling Pine Ridges of Shillong',
@@ -367,7 +367,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Hornbill Festival at Kisama Heritage Village',
       caption: 'The "Festival of Festivals" uniting all 16 Naga tribes in music, warrior dances, and crafts.',
-      imageUrl: 'https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hornbill_Festival%2CNagaland.jpg?width=1200',
     },
     {
       title: 'Dzukou Valley & Wild Lily Meadows',
@@ -384,12 +384,12 @@ export const STATE_GALLERIES = {
     {
       title: 'Konark Sun Temple & Chariot Wheels',
       caption: 'Colossal 13th-century temple engineered as Surya’s chariot with 24 carved stone sundials.',
-      imageUrl: 'https://images.unsplash.com/photo-1608958435020-e8a7109ba809?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Konarka_Temple.jpg?width=1200',
     },
     {
       title: 'Shree Jagannath Temple & Ratha Yatra, Puri',
       caption: 'Sacred coastal shrine celebrated for the monumental annual chariot festival and Mahaprasad.',
-      imageUrl: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rath_Yatra_Puri_07-11027.jpg?width=1200',
     },
     {
       title: 'Chilika Lake & Irrawaddy Dolphins',
@@ -406,7 +406,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Harmandir Sahib (Golden Temple), Amritsar',
       caption: 'The holiest Sikh Gurdwara reflecting in the sacred Amrit Sarovar, offering langar to all.',
-      imageUrl: 'https://images.unsplash.com/photo-1588096344356-9b497be23512?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/The_Golden_Temple_of_Amrithsar_7.jpg?width=1200',
     },
     {
       title: 'Golden Mustard Fields of Punjab (Sarson ke Khet)',
@@ -421,14 +421,14 @@ export const STATE_GALLERIES = {
     {
       title: 'Energetic Bhangra & Giddha Folk Dances',
       caption: 'Joyous harvest dances accompanied by the rhythmic beat of the traditional Dhol drum.',
-      imageUrl: 'https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bhangra-dance.jpg?width=1200',
     },
   ],
   'rajasthan': [
     {
       title: 'Hawa Mahal & Pink City Palaces, Jaipur',
       caption: 'The iconic 1799 Palace of Winds featuring 953 ornate pink sandstone latticed jharokhas.',
-      imageUrl: 'https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg?width=1200',
     },
     {
       title: 'Mehrangarh Fort & Blue City of Jodhpur',
@@ -438,12 +438,12 @@ export const STATE_GALLERIES = {
     {
       title: 'Lake Pichola & City Palace, Udaipur',
       caption: 'Romantic shimmering lakes and white marble island palaces in the historic kingdom of Mewar.',
-      imageUrl: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Udaipur_City_Palace.jpg?width=1200',
     },
     {
       title: 'Sam Sand Dunes of the Thar Desert, Jaisalmer',
       caption: 'Golden sand dunes, camel caravans, and starlit desert camps near the living golden fort.',
-      imageUrl: 'https://images.unsplash.com/photo-1609137144813-7d9921338f24?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Thar_Khuri.jpg?width=1200',
     },
   ],
   'sikkim': [
@@ -455,7 +455,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Gurudongmar High-Altitude Sacred Lake at 5,430m',
       caption: 'One of the highest lakes on Earth, revered by Buddhists, Sikhs, and Hindus.',
-      imageUrl: 'https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Gurudongmar_Lake_Sikkim%2C_India_%28edit%29.jpg?width=1200',
     },
     {
       title: 'Rumtek & Enchey Buddhist Monasteries',
@@ -472,17 +472,17 @@ export const STATE_GALLERIES = {
     {
       title: 'Meenakshi Amman Temple, Madurai',
       caption: 'Monumental multi-tiered Gopurams adorned with thousands of colorful mythological statues.',
-      imageUrl: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg?width=1200',
     },
     {
       title: 'Brihadisvara Great Living Chola Temple, Thanjavur',
       caption: '1,000-year-old monolithic granite Vimana temple tower built by Raja Raja Chola I.',
-      imageUrl: 'https://images.unsplash.com/photo-1608958435020-e8a7109ba809?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/A_collage_of_Great_living_Chola_temples_UNESCO_heritage_site.jpg?width=1200',
     },
     {
       title: 'Shore Temple & Rock Relinquishments, Mahabalipuram',
       caption: '7th-century Pallava coastal monuments and Arjuna’s Penance open-air rock bas-relief.',
-      imageUrl: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mamallapuram_view.jpg?width=1200',
     },
     {
       title: 'Vivekananda Rock Memorial, Kanyakumari',
@@ -494,7 +494,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Charminar & Old Hyderabad Markets',
       caption: 'Iconic 1591 monument with four 48m minarets overlooking the historic Laad Bazaar.',
-      imageUrl: 'https://images.unsplash.com/photo-1572445271230-a78b5944a659?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Charminar_Hyderabad_1.jpg?width=1200',
     },
     {
       title: 'Golconda Fort & Acoustic Echo System',
@@ -504,7 +504,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Ramappa Temple — Kakatiya UNESCO Heritage',
       caption: '13th-century sandstone temple constructed with floating bricks and carved black basalt pillars.',
-      imageUrl: 'https://images.unsplash.com/photo-1608958435020-e8a7109ba809?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ramappa_Temple_%28Human_Scale%29.jpg?width=1200',
     },
     {
       title: 'HITEC City & Modern Hyderabad Tech Hub',
@@ -521,7 +521,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Ujjayanta Palace, Agartala',
       caption: 'Magnificent Indo-Saracenic royal palace surrounded by Mughal gardens and musical fountains.',
-      imageUrl: 'https://images.unsplash.com/photo-1590766940554-634a7ed41450?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ujjayanta_palace_Tripura_State_Museum_Agartala_India.jpg?width=1200',
     },
     {
       title: 'Unakoti Rock-Cut Colossal Shiva Sculptures',
@@ -533,17 +533,17 @@ export const STATE_GALLERIES = {
     {
       title: 'Taj Mahal & Yamuna Riverfront, Agra',
       caption: 'The immortal white marble monument to love and supreme masterpiece of Mughal architecture.',
-      imageUrl: 'https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal_%28Edited%29.jpeg?width=1200',
     },
     {
       title: 'Ancient Ghats & Evening Ganga Aarti, Varanasi',
       caption: 'Dashashwamedh Ghat illuminated with sacred brass lamps, bells, and chanting on the Ganga.',
-      imageUrl: 'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kashi_Vishwanath.jpg?width=1200',
     },
     {
       title: 'Fatehpur Sikri & Buland Darwaza',
       caption: 'Emperor Akbar’s red sandstone imperial city and the world’s highest ceremonial gateway.',
-      imageUrl: 'https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg?width=1200',
     },
     {
       title: 'Bara Imambara & Bhulbhulaiya, Lucknow',
@@ -565,7 +565,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Nanda Devi Biosphere & Valley of Flowers',
       caption: 'UNESCO World Heritage alpine meadows carpeted with endemic flowers under Nanda Devi peak.',
-      imageUrl: 'https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Nanda_Devi_-_Hidden_Summit%2C_Uttarakhand_India_2013.jpg?width=1200',
     },
     {
       title: 'Jim Corbett National Park & Wild Tigers',
@@ -577,7 +577,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Victoria Memorial & Kolkata Maidan',
       caption: 'Stately white marble monument surrounded by sprawling heritage gardens in the City of Joy.',
-      imageUrl: 'https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Victoria_Memorial_situated_in_Kolkata.jpg?width=1200',
     },
     {
       title: 'Darjeeling Himalayan Railway & Tea Slopes',
@@ -587,24 +587,24 @@ export const STATE_GALLERIES = {
     {
       title: 'Sundarbans Mangrove Delta & Royal Bengal Tiger',
       caption: 'The world’s largest tidal halophytic mangrove forest and UNESCO biosphere reserve.',
-      imageUrl: 'https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sundarban_Tiger.jpg?width=1200',
     },
     {
       title: 'Durga Puja Celebrations & Artistic Pandals',
       caption: 'UNESCO Intangible Cultural Heritage festival celebrated with colossal illuminated thematic pandals.',
-      imageUrl: 'https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A8_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A7%8B%E0%A7%8E%E0%A6%B8%E0%A6%AC_%E0%A7%A8%E0%A7%A6%E0%A7%A7%E0%A7%AE.jpg?width=1200',
     },
   ],
   'delhi': [
     {
       title: 'Qutub Minar & Iron Pillar of Delhi',
       caption: 'World’s tallest fluted brick minaret dating to 1192 and the rust-resistant Gupta era pillar.',
-      imageUrl: 'https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Qutb_Minar_2022.jpg?width=1200',
     },
     {
       title: 'Humayun’s Tomb — Precursor to Taj Mahal',
       caption: 'The first garden-tomb on the Indian subcontinent, built in 1570 with Persian double domes.',
-      imageUrl: 'https://images.unsplash.com/photo-1592635196078-9fdc757f27f4?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal_%28Edited%29.jpeg?width=1200',
     },
     {
       title: 'India Gate & Kartavya Path, New Delhi',
@@ -614,14 +614,14 @@ export const STATE_GALLERIES = {
     {
       title: 'Red Fort (Lal Qila) & Chandni Chowk',
       caption: 'Historic seat of Mughal emperors where the Prime Minister unfurls the Tiranga every Independence Day.',
-      imageUrl: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Delhi_fort.jpg?width=1200',
     },
   ],
   'jammu-and-kashmir': [
     {
       title: 'Dal Lake & Floating Shikara Boats, Srinagar',
       caption: 'The "Jewel of Kashmir" lined with wooden houseboats and floating vegetable markets.',
-      imageUrl: 'https://images.unsplash.com/photo-1566837945700-30057527ade0?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Dal_Lake_Hazratbal_Srinagar.jpg?width=1200',
     },
     {
       title: 'Gulmarg Gondola & Snow Meadows',
@@ -631,14 +631,14 @@ export const STATE_GALLERIES = {
     {
       title: 'Pahalgam & Betaab Valley along Lidder River',
       caption: 'Picturesque alpine meadows, pine forests, and base for the holy Amarnath Yatra.',
-      imageUrl: 'https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pahalgam_Valley.jpg?width=1200',
     },
   ],
   'ladakh': [
     {
       title: 'Pangong Tso High-Altitude Lake',
       caption: 'Breathtaking endorheic lake changing shades from turquoise to cobalt blue at 4,225m.',
-      imageUrl: 'https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pangong_Tso_in_Ladakh.jpg?width=1200',
     },
     {
       title: 'Thiksey & Hemis Monasteries, Leh',
@@ -660,19 +660,19 @@ export const STATE_GALLERIES = {
     {
       title: 'Historic Cellular Jail (Kala Pani), Port Blair',
       caption: 'Colonial prison holding revered Indian freedom fighters, now a national memorial.',
-      imageUrl: 'https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Front_View_of_Cellular_Jail%2C_Port_Blair.JPG?width=1200',
     },
     {
       title: 'Coral Reefs & Marine Life of Elephant Beach',
       caption: 'Pristine underwater biodiversity, live coral gardens, and sea turtles in the Bay of Bengal.',
-      imageUrl: 'https://images.unsplash.com/photo-1570481662006-a3a1374699e8?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/The_Coral_Reef_at_the_Andaman_Islands.jpg?width=1200',
     },
   ],
   'chandigarh': [
     {
       title: 'Nek Chand’s Rock Garden',
       caption: 'Surreal sculpture garden created entirely from industrial and domestic recycled scrap.',
-      imageUrl: 'https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Open_Hand_monument%2C_Chandigarh.jpg?width=1200',
     },
     {
       title: 'Sukhna Lake & Shivalik Foothills',
@@ -682,7 +682,7 @@ export const STATE_GALLERIES = {
     {
       title: 'Capitol Complex — Le Corbusier UNESCO Site',
       caption: 'Modernist monumental architecture featuring the Open Hand Monument and High Court.',
-      imageUrl: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Palace_of_Assembly_Chandigarh_2006.jpg?width=1200',
     },
   ],
   'dadra-and-nagar-haveli-and-daman-and-diu': [
@@ -706,14 +706,14 @@ export const STATE_GALLERIES = {
     {
       title: 'Kavaratti Marine Aquarium & Coral Reefs',
       caption: 'The capital island famous for white mosques, coconut groves, and sea turtle lagoons.',
-      imageUrl: 'https://images.unsplash.com/photo-1570481662006-a3a1374699e8?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/The_Coral_Reef_at_the_Andaman_Islands.jpg?width=1200',
     },
   ],
   'puducherry': [
     {
       title: 'French Quarter (White Town) & Promenade Beach',
       caption: 'Colonial mustard-yellow villas, bougainvillea archways, and cobblestone seaside avenues.',
-      imageUrl: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pondicherry-Rock_beach_aerial_view.jpg?width=1200',
     },
     {
       title: 'Auroville Matrimandir & Peace Golden Globe',

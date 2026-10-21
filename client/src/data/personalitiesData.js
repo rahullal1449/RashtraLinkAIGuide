@@ -18,7 +18,7 @@ export const personalitiesData = [
       'Awarded the Bharat Ratna (1997), India’s highest civilian honour',
       'Author of inspiring bestsellers including Wings of Fire and Ignited Minds',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/A._P._J._Abdul_Kalam.jpg?width=800',
     sources: [{ title: 'President of India - Profile of Dr. APJ Abdul Kalam', url: 'https://presidentofindia.nic.in', publisher: 'President Secretariat' }],
   },
   {
@@ -35,7 +35,7 @@ export const personalitiesData = [
       'Founded Visva-Bharati University in Santiniketan (UNESCO World Heritage Site)',
       'Created Rabindra Sangeet, a genre comprising over 2,200 distinct songs',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rabindranath_Tagore.jpg?width=800',
     sources: [{ title: 'Nobel Prize in Literature 1913 - Rabindranath Tagore', url: 'https://www.nobelprize.org/prizes/literature/1913/tagore/biographical/', publisher: 'Nobel Foundation' }],
   },
   {
@@ -52,7 +52,7 @@ export const personalitiesData = [
       'Established Sabarmati Ashram in Ahmedabad and Sevagram Ashram in Wardha',
       'His birthday, 2 October, is observed worldwide as the International Day of Non-Violence',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_Gandhi.jpg?width=800',
     sources: [{ title: 'Gandhi Heritage Portal', url: 'https://www.gandhiheritageportal.org', publisher: 'Ministry of Culture' }],
   },
   {
@@ -69,7 +69,7 @@ export const personalitiesData = [
       'Holdings of doctorates from Columbia University and the London School of Economics',
       'Posthumously conferred the Bharat Ratna in 1990',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Dr._Bhimrao_Ambedkar.jpg?width=800',
     sources: [{ title: 'Dr. Ambedkar Foundation', url: 'https://ambedkarfoundation.nic.in', publisher: 'Ministry of Social Justice' }],
   },
   {
@@ -86,7 +86,7 @@ export const personalitiesData = [
       'Established the modern Indian Administrative Service (IAS) and Indian Police Service (IPS)',
       'Commemorated with the Statue of Unity in Kevadia (the world’s tallest statue at 182m)',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sardar_patel_%28cropped%29.jpg?width=800',
     sources: [{ title: 'National Portal of India - Sardar Patel', url: 'https://www.india.gov.in', publisher: 'National Informatics Centre' }],
   },
   {
@@ -103,7 +103,7 @@ export const personalitiesData = [
       'Implemented progressive land revenue systems and banned feudal exploitation',
       'Constructed and reinforced over 300 hill and coastal forts across the Western Ghats',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Shivaji_British_Museum.jpg?width=800',
     sources: [{ title: 'Maharashtra State Archives - Chhatrapati Shivaji', url: 'https://maharashtra.gov.in', publisher: 'Govt of Maharashtra' }],
   },
   {
@@ -120,7 +120,7 @@ export const personalitiesData = [
       'Created the Rani of Jhansi Regiment, one of the world’s earliest all-female military combat units',
       'His birthday, 23 January, is commemorated nationally as Parakram Diwas',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Subhas_Chandra_Bose_NRB.jpg?width=800',
     sources: [{ title: 'Netaji Research Bureau', url: 'https://netaji.org', publisher: 'Netaji Research Bureau' }],
   },
   {
@@ -137,7 +137,7 @@ export const personalitiesData = [
       'First Indian Director of the Indian Institute of Science (IISc) Bengaluru in 1933',
       'Awarded the Bharat Ratna in 1954',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sir_CV_Raman.JPG?width=800',
     sources: [{ title: 'Nobel Prize in Physics 1930 - C.V. Raman', url: 'https://www.nobelprize.org/prizes/physics/1930/raman/biographical/', publisher: 'Nobel Foundation' }],
   },
   {
@@ -153,7 +153,7 @@ export const personalitiesData = [
       'Immortalized in Indian history and literature ("Khoob ladi mardaani woh toh Jhansi wali rani thi")',
       'Symbol of female empowerment, martial leadership, and patriotic self-determination',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rani_of_jhansi.jpg?width=800',
     sources: [{ title: 'Archaeological Survey of India - Jhansi Fort & Rani Lakshmibai', url: 'https://asi.nic.in', publisher: 'ASI' }],
   },
   {
@@ -170,7 +170,7 @@ export const personalitiesData = [
       'His struggle led directly to the enactment of the landmark Chota Nagpur Tenancy Act (CNT Act) of 1908',
       'Commemorated nationally every 15 November on Janjatiya Gaurav Divas',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Birsa_Munda.jpg?width=800',
     sources: [{ title: 'Ministry of Tribal Affairs - Bhagwan Birsa Munda', url: 'https://tribal.nic.in', publisher: 'Ministry of Tribal Affairs' }],
   },
   {
@@ -187,7 +187,7 @@ export const personalitiesData = [
       'Authored influential revolutionary essays including "Why I Am an Atheist"',
       'Demonstrated extraordinary fearlessness and intellectual clarity during the Lahore Conspiracy trials',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bhagat_Singh_1929.jpg?width=800',
     sources: [{ title: 'National Archives of India - Bhagat Singh Papers', url: 'https://nationalarchives.nic.in', publisher: 'National Archives of India' }],
   },
   {
@@ -204,7 +204,7 @@ export const personalitiesData = [
       'Formulated the Ramanujan Prime, Ramanujan Theta function, and mock theta functions',
       'His birthday, 22 December, is observed nationally in India as National Mathematics Day',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Srinivasa_Ramanujan_-_OPC_-_1.jpg?width=800',
     sources: [{ title: 'National Mathematics Day - Vigyan Prasar', url: 'https://vigyanprasar.gov.in', publisher: 'Department of Science and Technology' }],
   },
   {
@@ -221,7 +221,7 @@ export const personalitiesData = [
       'Pioneered guerrilla warfare in the rugged Aravalli mountain passes',
       'Symbol of Rajput valor, self-respect, and patriotic sacrifice',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Maharana_Pratap_By_Surendra_Singh_Shaktawat.jpg?width=800',
     sources: [{ title: 'Rajasthan Tourism - Maharana Pratap Memorial', url: 'https://www.tourism.rajasthan.gov.in', publisher: 'Department of Tourism, Rajasthan' }],
   },
   {
@@ -238,7 +238,7 @@ export const personalitiesData = [
       'His immortal motto: "My uncle is not greater than my country" reflects uncompromising duty',
       'National Defence Academy (NDA) awards the prestigious Lachit Borphukan Gold Medal annually to its best cadet',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Lachit_Borphukan.jpg?width=800',
     sources: [{ title: 'Assam Portal - Lachit Borphukan', url: 'https://assam.gov.in', publisher: 'Government of Assam' }],
   },
   {
@@ -255,7 +255,7 @@ export const personalitiesData = [
       'Gold Medallist at the 2014 Asian Games and 2018 Commonwealth Games',
       'Conferred Padma Vibhushan (2020), India’s second-highest civilian award',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mary_Kom_with_Pranab_%28cropped%29.jpg?width=800',
     sources: [{ title: 'Ministry of Youth Affairs and Sports - Mary Kom Profile', url: 'https://yas.nic.in', publisher: 'Govt of India' }],
   },
   {
@@ -272,7 +272,7 @@ export const personalitiesData = [
       'Awarded the Congressional Space Medal of Honor and NASA Space Flight Medal',
       'Global inspiration for millions of girls pursuing STEM and aerospace careers',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kalpana_Chawla%2C_NASA_photo_portrait_in_orange_suit.jpg?width=800',
     sources: [{ title: 'NASA Biographical Data - Kalpana Chawla', url: 'https://www.nasa.gov', publisher: 'NASA' }],
   },
   {
@@ -289,7 +289,7 @@ export const personalitiesData = [
       'Founded the University of Mysore, State Bank of Mysore, and Mysore Iron and Steel Works',
       'Engineers’ Day is celebrated across India on his birthday, 15 September',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vishveshvarayya_in_his_30%27s.jpg?width=800',
     sources: [{ title: 'Karnataka State Archives - Sir M. Visvesvaraya', url: 'https://karnataka.gov.in', publisher: 'Govt of Karnataka' }],
   },
   {
@@ -306,7 +306,7 @@ export const personalitiesData = [
       'Conferred a commemorative postal stamp in his honor in 2009 by India Post',
       'Honoured during Azadi Ka Amrit Mahotsav for his historic patriotic contribution',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pingali_Venkayya_2009_stamp_of_India.jpg?width=800',
     sources: [{ title: 'Amrit Mahotsav - Pingali Venkayya', url: 'https://amritmahotsav.nic.in', publisher: 'Ministry of Culture' }],
   },
   {
@@ -323,7 +323,7 @@ export const personalitiesData = [
       'Authored classic commentaries on the Principal Upanishads, Bhagavad Gita, and Brahma Sutras',
       'Composed timeless devotional hymns including Bhaja Govindam and Saundarya Lahari',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Raja_Ravi_Varma_-_Sankaracharya.jpg?width=800',
     sources: [{ title: 'Archaeological Survey of India - Adi Shankara Janmabhoomi Kalady', url: 'https://asi.nic.in', publisher: 'ASI' }],
   },
   {
@@ -340,7 +340,7 @@ export const personalitiesData = [
       'Accurately explained that lunar and solar eclipses are caused by shadow casting, not mythological demons',
       'India’s first satellite launched into space in 1975 was named "Aryabhata" in his everlasting honor',
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Aryabhatta_of_Bihar.jpg?width=800',
     sources: [{ title: 'ISRO - Aryabhata Satellite Legacy', url: 'https://www.isro.gov.in', publisher: 'ISRO' }],
   },
 ];

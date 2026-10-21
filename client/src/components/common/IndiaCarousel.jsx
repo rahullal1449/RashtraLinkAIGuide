@@ -119,7 +119,7 @@ export const INDIA_CAROUSEL_IMAGES = [
     region: 'East India',
     category: 'UNESCO World Heritage',
     description: 'Colossal 13th-century stone temple conceived as the celestial chariot of Surya the Sun God, adorned with 24 intricately carved stone wheels acting as sundials.',
-    imageUrl: 'https://images.unsplash.com/photo-1608958435020-e8a7109ba809?auto=format&fit=crop&w=1600&q=85',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Konarka_Temple.jpg?width=1600',
     fallbackUrl: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1600&q=80',
   },
   {
@@ -130,7 +130,7 @@ export const INDIA_CAROUSEL_IMAGES = [
     region: 'South India',
     category: 'Dravidian Architecture',
     description: 'Historic temple complex on the Vaigai river featuring 14 monumental multi-tiered gateway towers (Gopurams) adorned with thousands of vibrant painted sculptures.',
-    imageUrl: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1600&q=85',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg?width=1600',
     fallbackUrl: 'https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=1600&q=80',
   },
   {
@@ -163,7 +163,7 @@ export const INDIA_CAROUSEL_IMAGES = [
     region: 'Northeast India',
     category: 'Indigenous Bio-Engineering',
     description: 'Hand-woven aerial root suspension bridges engineered across mountain gorges by the Khasi and Jaintia tribes from rubber fig trees (Ficus elastica).',
-    imageUrl: 'https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=1600&q=85',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Living_root_bridges,_Nongriat_village,_Meghalaya2.jpg?width=1600',
     fallbackUrl: 'https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?auto=format&fit=crop&w=1600&q=80',
   },
   {
@@ -185,7 +185,7 @@ export const INDIA_CAROUSEL_IMAGES = [
     region: 'South India',
     category: 'Qutb Shahi Heritage',
     description: 'Historic 1591 monument with four 48.7-meter stucco minarets, anchoring the bustling Laad Bazaar famed for lacquer bangles and Hyderabadi pearls.',
-    imageUrl: 'https://images.unsplash.com/photo-1572445271230-a78b5944a659?auto=format&fit=crop&w=1600&q=85',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Charminar_Hyderabad_1.jpg?width=1600',
     fallbackUrl: 'https://images.unsplash.com/photo-1600100397608-f010f4439066?auto=format&fit=crop&w=1600&q=80',
   },
   {
@@ -207,7 +207,7 @@ export const INDIA_CAROUSEL_IMAGES = [
     region: 'South India',
     category: 'Indo-Saracenic Palace',
     description: 'The official royal residence of the Wadiyar dynasty, illuminated with nearly 100,000 electric bulbs during Sunday evenings and the world-famous Mysuru Dasara festival.',
-    imageUrl: 'https://images.unsplash.com/photo-1590766940554-634a7ed41450?auto=format&fit=crop&w=1600&q=85',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mysore_Palace_Dussera_(29633564994).jpg?width=1600',
     fallbackUrl: 'https://images.unsplash.com/photo-1600100397608-f010f4439066?auto=format&fit=crop&w=1600&q=80',
   },
   {
@@ -229,7 +229,7 @@ export const INDIA_CAROUSEL_IMAGES = [
     region: 'Northeast India',
     category: 'UNESCO Wildlife Sanctuary',
     description: 'Brahmaputra alluvial grasslands harboring two-thirds of the world’s surviving population of the great Indian one-horned rhinoceros alongside wild water buffaloes.',
-    imageUrl: 'https://images.unsplash.com/photo-1575550959106-5a7defe28b56?auto=format&fit=crop&w=1600&q=85',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Beauty_of_Kaziranga_National_Park.jpg?width=1600',
     fallbackUrl: 'https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=1600&q=80',
   },
   {

@@ -69,7 +69,7 @@ export const statesData = [
       stateFlower: 'Jasmine',
       stateTree: 'Neem',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tirumala_090615.jpg?width=1200',
     sources: [
       { title: 'Andhra Pradesh State Portal', url: 'https://www.ap.gov.in', publisher: 'Government of Andhra Pradesh' },
       { title: 'Census of India - Andhra Pradesh', url: 'https://censusindia.gov.in', publisher: 'Office of the Registrar General & Census Commissioner' },
@@ -138,7 +138,7 @@ export const statesData = [
       stateFlower: 'Foxtail Orchid',
       stateTree: 'Hollong',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1571536802807-30451e3955d8?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/TawangMonastery-ArunachalPradesh-1.jpg?width=1200',
     sources: [
       { title: 'Arunachal Pradesh Portal', url: 'https://arunachalpradesh.gov.in', publisher: 'Govt of Arunachal Pradesh' },
       { title: 'Arunachal Tourism', url: 'https://arunachaltourism.com', publisher: 'Department of Tourism' },
@@ -207,7 +207,7 @@ export const statesData = [
       stateFlower: 'Foxtail Orchid (Kopou Phool)',
       stateTree: 'Hollong',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1596401057633-54a8fe8ef647?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Beauty_of_Kaziranga_National_Park.jpg?width=1200',
     sources: [
       { title: 'Government of Assam Portal', url: 'https://assam.gov.in', publisher: 'Govt of Assam' },
       { title: 'Assam Tourism Development Corporation', url: 'https://assamtourism.gov.in', publisher: 'ATDC' },
@@ -276,7 +276,7 @@ export const statesData = [
       stateFlower: 'Kachnar',
       stateTree: 'Peepal',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg?width=1200',
     sources: [
       { title: 'Bihar State Portal', url: 'https://bihar.gov.in', publisher: 'Government of Bihar' },
       { title: 'Bihar Tourism Portal', url: 'https://tourism.bihar.gov.in', publisher: 'Department of Tourism, Bihar' },
@@ -345,7 +345,7 @@ export const statesData = [
       stateFlower: 'French Marigold',
       stateTree: 'Sal',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1609137144822-031a5477943c?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bhoramdeo_Temple%2C_Kawardha.jpg?width=1200',
     sources: [
       { title: 'Chhattisgarh State Portal', url: 'https://chhattisgarh.gov.in', publisher: 'Govt of Chhattisgarh' },
       { title: 'Chhattisgarh Tourism Board', url: 'https://chhattisgarhtourism.cg.gov.in', publisher: 'CTB' },
@@ -414,7 +414,7 @@ export const statesData = [
       stateFlower: 'Red Jasmine',
       stateTree: 'Matti (Terminalia crenulata)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/BeachFun.jpg?width=1200',
     sources: [
       { title: 'Official Portal of Govt of Goa', url: 'https://www.goa.gov.in', publisher: 'Government of Goa' },
       { title: 'Goa Tourism Development Corporation', url: 'https://goa-tourism.com', publisher: 'GTDC' },
@@ -483,7 +483,7 @@ export const statesData = [
       stateFlower: 'Marigold (Galdgota)',
       stateTree: 'Banyan',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1599818816943-8555e7144bf3?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rani_ki_vav_02.jpg?width=1200',
     sources: [
       { title: 'Gujarat Official Portal', url: 'https://gujaratindia.gov.in', publisher: 'Govt of Gujarat' },
       { title: 'Gujarat Tourism', url: 'https://gujarattourism.com', publisher: 'Tourism Corporation of Gujarat Ltd' },
@@ -552,7 +552,7 @@ export const statesData = [
       stateFlower: 'Lotus',
       stateTree: 'Peepal',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cyber_City_View.jpg?width=1200',
     sources: [
       { title: 'Haryana State Portal', url: 'https://haryana.gov.in', publisher: 'Government of Haryana' },
       { title: 'Haryana Tourism', url: 'https://haryanatourism.gov.in', publisher: 'Haryana Tourism Corporation' },
@@ -621,7 +621,7 @@ export const statesData = [
       stateFlower: 'Pink Rhododendron',
       stateTree: 'Deodar Cedar',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kullu_Valley_near_Manali%2C_Himachal_Pradesh%2C_India.jpg?width=1200',
     sources: [
       { title: 'Himachal Pradesh Official Portal', url: 'https://himachal.nic.in', publisher: 'Government of Himachal Pradesh' },
       { title: 'Department of Tourism & Civil Aviation HP', url: 'https://himachaltourism.gov.in', publisher: 'HP Tourism' },
@@ -690,7 +690,7 @@ export const statesData = [
       stateFlower: 'Palash (Butea monosperma)',
       stateTree: 'Sal',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Views_of_Shikharji_on_way_to_Anantnatha_Tonk_3.jpg?width=1200',
     sources: [
       { title: 'Jharkhand State Portal', url: 'https://jharkhand.gov.in', publisher: 'Government of Jharkhand' },
       { title: 'Department of Tourism Jharkhand', url: 'https://tourism.jharkhand.gov.in', publisher: 'Jharkhand Tourism' },
@@ -759,7 +759,7 @@ export const statesData = [
       stateFlower: 'Lotus',
       stateTree: 'Sandalwood',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hampi_virupaksha_temple.jpg?width=1200',
     sources: [
       { title: 'Karnataka State Portal', url: 'https://karnataka.gov.in', publisher: 'Government of Karnataka' },
       { title: 'Karnataka Tourism Department', url: 'https://karnatakatourism.org', publisher: 'Department of Tourism' },
@@ -828,7 +828,7 @@ export const statesData = [
       stateFlower: 'Kanikonna (Golden Shower Tree)',
       stateTree: 'Coconut Palm',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Boathouse_%287063399547%29.jpg?width=1200',
     sources: [
       { title: 'Kerala Government Portal', url: 'https://kerala.gov.in', publisher: 'Government of Kerala' },
       { title: 'Kerala Tourism Official Website', url: 'https://www.keralatourism.org', publisher: 'Department of Tourism, Govt of Kerala' },
@@ -897,7 +897,7 @@ export const statesData = [
       stateFlower: 'White Lily',
       stateTree: 'Banyan',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/1_Khajuraho.jpg?width=1200',
     sources: [
       { title: 'MP Government Portal', url: 'https://mp.gov.in', publisher: 'Government of Madhya Pradesh' },
       { title: 'Madhya Pradesh Tourism Board', url: 'https://www.mptourism.com', publisher: 'MPTB' },
@@ -966,7 +966,7 @@ export const statesData = [
       stateFlower: 'Pride of India (Jarul)',
       stateTree: 'Mango',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Gateway_of_India_-Mumbai.jpg?width=1200',
     sources: [
       { title: 'Maharashtra State Portal', url: 'https://www.maharashtra.gov.in', publisher: 'Government of Maharashtra' },
       { title: 'Maharashtra Tourism Development Corporation', url: 'https://www.maharashtratourism.gov.in', publisher: 'MTDC' },
@@ -1035,7 +1035,7 @@ export const statesData = [
       stateFlower: 'Shirui Lily',
       stateTree: 'Uningthou (Phoebe hainesiana)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1596401057633-54a8fe8ef647?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pumlenpat_Lake.jpg?width=1200',
     sources: [
       { title: 'Manipur State Official Portal', url: 'https://manipur.gov.in', publisher: 'Government of Manipur' },
       { title: 'Manipur Tourism', url: 'https://manipurtourism.gov.in', publisher: 'Department of Tourism, Manipur' },
@@ -1104,7 +1104,7 @@ export const statesData = [
       stateFlower: 'Lady’s Slipper Orchid',
       stateTree: 'White Cedar (Gamhar)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Dawki_River%2C_Meghalaya%2C_India.jpg?width=1200',
     sources: [
       { title: 'Meghalaya State Portal', url: 'https://meghalaya.gov.in', publisher: 'Government of Meghalaya' },
       { title: 'Meghalaya Tourism', url: 'https://www.meghalayatourism.in', publisher: 'Directorate of Tourism, Meghalaya' },
@@ -1173,7 +1173,7 @@ export const statesData = [
       stateFlower: 'Red Vanda Orchid (Senhri)',
       stateTree: 'Iron Wood (Herhse)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Embossed_Figures_Kawtchhuah_Ropui_Vangchhia_Mapuia_Hnamte_%281%29.JPG?width=1200',
     sources: [
       { title: 'Mizoram Official Portal', url: 'https://mizoram.gov.in', publisher: 'Government of Mizoram' },
       { title: 'Mizoram Tourism', url: 'https://tourism.mizoram.gov.in', publisher: 'Department of Tourism, Mizoram' },
@@ -1242,7 +1242,7 @@ export const statesData = [
       stateFlower: 'Tree Rhododendron',
       stateTree: 'Alder',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1596401057633-54a8fe8ef647?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kapamodzu.jpg?width=1200',
     sources: [
       { title: 'Nagaland State Portal', url: 'https://nagaland.gov.in', publisher: 'Government of Nagaland' },
       { title: 'Nagaland Tourism', url: 'https://tourism.nagaland.gov.in', publisher: 'Department of Tourism, Nagaland' },
@@ -1311,7 +1311,7 @@ export const statesData = [
       stateFlower: 'Ashoka (Saraca asoca)',
       stateTree: 'Sacred Fig (Peepal)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Konarka_Temple.jpg?width=1200',
     sources: [
       { title: 'Odisha Government Portal', url: 'https://odisha.gov.in', publisher: 'Government of Odisha' },
       { title: 'Odisha Tourism', url: 'https://odishatourism.gov.in', publisher: 'Department of Tourism, Odisha' },
@@ -1380,7 +1380,7 @@ export const statesData = [
       stateFlower: 'Gladiolus',
       stateTree: 'Sheesham (Tahli)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Golden_Temple%2C_Amritsar%2C_Punjab_UNAG.jpg?width=1200',
     sources: [
       { title: 'Punjab State Portal', url: 'https://punjab.gov.in', publisher: 'Government of Punjab' },
       { title: 'Punjab Tourism', url: 'https://punjabtourism.punjab.gov.in', publisher: 'Department of Tourism and Cultural Affairs' },
@@ -1449,7 +1449,7 @@ export const statesData = [
       stateFlower: 'Rohida (Tecomella undulata)',
       stateTree: 'Khejri (Prosopis cineraria)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1599818816943-8555e7144bf3?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Thar_Khuri.jpg?width=1200',
     sources: [
       { title: 'Rajasthan State Portal', url: 'https://rajasthan.gov.in', publisher: 'Government of Rajasthan' },
       { title: 'Rajasthan Tourism Official Portal', url: 'https://www.tourism.rajasthan.gov.in', publisher: 'Department of Tourism, Rajasthan' },
@@ -1518,7 +1518,7 @@ export const statesData = [
       stateFlower: 'Noble Dendrobium Orchid',
       stateTree: 'Rhododendron niveum',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1571536802807-30451e3955d8?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Gurudongmar_Lake_Sikkim%2C_India_%28edit%29.jpg?width=1200',
     sources: [
       { title: 'Sikkim State Official Portal', url: 'https://sikkim.gov.in', publisher: 'Government of Sikkim' },
       { title: 'Sikkim Tourism', url: 'https://www.sikkimtourism.gov.in', publisher: 'Department of Tourism and Civil Aviation' },
@@ -1587,7 +1587,7 @@ export const statesData = [
       stateFlower: 'Glory Lily (Kanthal)',
       stateTree: 'Palmyra Palm',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mamallapuram_view.jpg?width=1200',
     sources: [
       { title: 'Tamil Nadu Government Portal', url: 'https://www.tn.gov.in', publisher: 'Government of Tamil Nadu' },
       { title: 'Tamil Nadu Tourism', url: 'https://www.tamilnadutourism.tn.gov.in', publisher: 'Department of Tourism, Tamil Nadu' },
@@ -1656,7 +1656,7 @@ export const statesData = [
       stateFlower: 'Tangedu (Senna auriculata)',
       stateTree: 'Jammi Chettu (Prosopis cineraria)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/A_typical_charminar_evening.jpg?width=1200',
     sources: [
       { title: 'Telangana State Portal', url: 'https://telangana.gov.in', publisher: 'Government of Telangana' },
       { title: 'Telangana Tourism', url: 'https://tourism.telangana.gov.in', publisher: 'Telangana State Tourism Development Corporation' },
@@ -1725,7 +1725,7 @@ export const statesData = [
       stateFlower: 'Indian Rose Chestnut (Nageshwar)',
       stateTree: 'Agarwood (Aquilaria agallocha)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1571536802807-30451e3955d8?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ujjayanta_palace_Tripura_State_Museum_Agartala_India.jpg?width=1200',
     sources: [
       { title: 'Tripura State Portal', url: 'https://tripura.gov.in', publisher: 'Government of Tripura' },
       { title: 'Tripura Tourism', url: 'https://tripuratourism.gov.in', publisher: 'Tripura Tourism Development Corporation' },
@@ -1794,7 +1794,7 @@ export const statesData = [
       stateFlower: 'Palash (Butea monosperma)',
       stateTree: 'Ashoka',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal_%28Edited%29.jpeg?width=1200',
     sources: [
       { title: 'Uttar Pradesh State Portal', url: 'https://up.gov.in', publisher: 'Government of Uttar Pradesh' },
       { title: 'Uttar Pradesh Tourism', url: 'https://uptourism.gov.in', publisher: 'Department of Tourism, UP' },
@@ -1863,7 +1863,7 @@ export const statesData = [
       stateFlower: 'Brahma Kamal (Saussurea obvallata)',
       stateTree: 'Burans (Rhododendron)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Nanda_Devi_-_Hidden_Summit%2C_Uttarakhand_India_2013.jpg?width=1200',
     sources: [
       { title: 'Uttarakhand State Portal', url: 'https://uk.gov.in', publisher: 'Government of Uttarakhand' },
       { title: 'Uttarakhand Tourism Development Board', url: 'https://uttarakhandtourism.gov.in', publisher: 'UTDB' },
@@ -1932,7 +1932,7 @@ export const statesData = [
       stateFlower: 'Night-flowering Jasmine (Shephali / Shiuli)',
       stateTree: 'Devil Tree (Chatim)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Howrah_bridge_betwixt_Lights.jpg?width=1200',
     sources: [
       { title: 'West Bengal State Portal', url: 'https://wb.gov.in', publisher: 'Government of West Bengal' },
       { title: 'West Bengal Tourism', url: 'https://www.wbtourism.gov.in', publisher: 'Department of Tourism, Government of West Bengal' },
@@ -2003,7 +2003,7 @@ export const statesData = [
       stateFlower: 'Pyinma (Lagerstroemia speciosa)',
       stateTree: 'Andaman Padauk (Pterocarpus dalbergioides)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/The_Coral_Reef_at_the_Andaman_Islands.jpg?width=1200',
     sources: [
       { title: 'Andaman and Nicobar Administration Portal', url: 'https://www.andaman.gov.in', publisher: 'UT Administration of A&N Islands' },
       { title: 'Andaman Tourism', url: 'https://www.andamantourism.gov.in', publisher: 'Directorate of Tourism' },
@@ -2072,7 +2072,7 @@ export const statesData = [
       stateFlower: 'Dhak (Butea monosperma)',
       stateTree: 'Mango',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Open_Hand_monument%2C_Chandigarh.jpg?width=1200',
     sources: [
       { title: 'Chandigarh Administration Official Portal', url: 'https://chandigarh.gov.in', publisher: 'Chandigarh Administration' },
       { title: 'Chandigarh Tourism', url: 'https://chandigarhtourism.gov.in', publisher: 'Department of Tourism, Chandigarh' },
@@ -2141,7 +2141,7 @@ export const statesData = [
       stateFlower: 'Not officially designated',
       stateTree: 'Not officially designated',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Old_Goa%2C_Se_Cathedral%2C_Panoramic_view.jpg?width=1200',
     sources: [
       { title: 'Official Portal of DNH and DD', url: 'https://daman.nic.in', publisher: 'UT Administration of DNH & DD' },
       { title: 'Daman & Diu Tourism', url: 'https://www.damantourism.com', publisher: 'Department of Tourism' },
@@ -2210,7 +2210,7 @@ export const statesData = [
       stateFlower: 'Alfalfa',
       stateTree: 'Flamboyant (Gulmohar)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Delhi_fort.jpg?width=1200',
     sources: [
       { title: 'Government of NCT of Delhi', url: 'https://delhi.gov.in', publisher: 'Government of NCT of Delhi' },
       { title: 'Delhi Tourism', url: 'https://delhitourism.gov.in', publisher: 'Delhi Tourism and Transportation Development Corporation' },
@@ -2279,7 +2279,7 @@ export const statesData = [
       stateFlower: 'Common Lotus',
       stateTree: 'Chinar (Platanus orientalis)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pahalgam_Valley.jpg?width=1200',
     sources: [
       { title: 'Jammu & Kashmir Official Portal', url: 'https://jk.gov.in', publisher: 'Government of Jammu and Kashmir' },
       { title: 'J&K Tourism', url: 'https://jktourism.jk.gov.in', publisher: 'Directorate of Tourism, J&K' },
@@ -2348,7 +2348,7 @@ export const statesData = [
       stateFlower: 'Not officially designated',
       stateTree: 'Not officially designated',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pangong_Tso_in_Ladakh.jpg?width=1200',
     sources: [
       { title: 'Administration of Union Territory of Ladakh', url: 'https://ladakh.nic.in', publisher: 'UT Administration of Ladakh' },
       { title: 'Ladakh Tourism', url: 'https://tourism.ladakh.gov.in', publisher: 'Department of Tourism, Ladakh' },
@@ -2417,7 +2417,7 @@ export const statesData = [
       stateFlower: 'Neelakurinji (Strobilanthes kunthiana)',
       stateTree: 'Breadfruit (Artocarpus altilis)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/A_beach_side_resort_at_Kadmat_Island%2C_Lakshadweep.jpg?width=1200',
     sources: [
       { title: 'Lakshadweep UT Portal', url: 'https://lakshadweep.gov.in', publisher: 'UT Administration of Lakshadweep' },
       { title: 'SPORTS Lakshadweep Tourism', url: 'https://lakshadweeptourism.nic.in', publisher: 'Society for Promotion of Nature Tourism and Sports' },
@@ -2486,7 +2486,7 @@ export const statesData = [
       stateFlower: 'Cannonball Flower (Nagalinga)',
       stateTree: 'Bael Fruit Tree (Vilvam)',
     },
-    bannerImage: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=80',
+    bannerImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pondicherry-Rock_beach_aerial_view.jpg?width=1200',
     sources: [
       { title: 'Government of Puducherry Portal', url: 'https://www.py.gov.in', publisher: 'Government of Puducherry' },
       { title: 'Puducherry Tourism', url: 'https://pondytourism.in', publisher: 'Department of Tourism, Puducherry' },

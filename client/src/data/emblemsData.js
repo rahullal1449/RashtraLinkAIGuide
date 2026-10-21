@@ -49,7 +49,7 @@ export const stateAnimalsMap = {
   // Nilgiri Tahr (Tamil Nadu)
   'nilgiri tahr': {
     name: 'Nilgiri Tahr (Nilgiritragus hylocrius)',
-    imageUrl: 'https://images.unsplash.com/photo-1575550959106-5a7defe28b56?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Nilgiri_Tahr_at_Eravikulam_National_Park.jpg?width=800',
     description: 'Endangered mountain ungulate uniquely endemic to the montane shola grasslands of the Western Ghats.'
   },
   // Barasingha / Swamp Deer (MP, UP)
@@ -72,19 +72,19 @@ export const stateAnimalsMap = {
   // Wild Water Buffalo (Chhattisgarh)
   'wild water buffalo': {
     name: 'Wild Water Buffalo (Bubalus arnee)',
-    imageUrl: 'https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Water_Buffalo_Bubalus_arnee_by_Dr_Raju_Kasambe_IMG_0347_(11)_(cropped).jpg?width=800',
     description: 'Massive riverine bovine with the longest horns of any living mammal, native to Indravati.'
   },
   // Sangai (Manipur)
   'sangai': {
     name: 'Sangai Dancing Deer (Rucervus eldii eldii)',
-    imageUrl: 'https://images.unsplash.com/photo-1484406566174-9da000fda645?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cervus_eldii4.jpg?width=800',
     description: 'Critically endangered deer species endemic solely to the floating phumdis of Loktak Lake in Keibul Lamjao.'
   },
   // Clouded Leopard (Meghalaya)
   'clouded leopard': {
     name: 'Clouded Leopard (Neofelis nebulosa)',
-    imageUrl: 'https://images.unsplash.com/photo-1564349683136-77e08dba1ef6?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Neofelis_nebulosa.jpg?width=800',
     description: 'Adept tree-climbing felid with cloud-like rosette coat roaming the dense Khasi and Garo hill forests.'
   },
   // Mithun / Gayal (Arunachal Pradesh, Nagaland)
@@ -119,7 +119,7 @@ export const stateAnimalsMap = {
   // Fishing Cat (West Bengal)
   'fishing cat': {
     name: 'Fishing Cat (Prionailurus viverrinus)',
-    imageUrl: 'https://images.unsplash.com/photo-1564349683136-77e08dba1ef6?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Prionailurus_viverrinus_01.jpg?width=800',
     description: 'Nocturnal wetland specialist cat expertly hunting fish across Sundarbans mangrove reed beds.'
   },
   // Dugong (Andaman & Nicobar)
@@ -155,7 +155,7 @@ export const stateBirdsMap = {
   },
   'hornbill': {
     name: 'Great Indian Hornbill',
-    imageUrl: 'https://images.unsplash.com/photo-1551085254-e96b210df58a?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Great_hornbill_Photograph_by_Shantanu_Kuveskar.jpg?width=800',
   },
   'sparrow': {
     name: 'House Sparrow',
@@ -179,7 +179,7 @@ export const stateBirdsMap = {
   },
   'monal': {
     name: 'Himalayan Monal',
-    imageUrl: 'https://images.unsplash.com/photo-1551085254-e96b210df58a?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Himalayan_Monal_at_Sagarmatha_National_Park,_Nepal.jpg?width=800',
   },
   'roller': {
     name: 'Indian Roller (Neelkanth)',
@@ -207,7 +207,7 @@ export const stateBirdsMap = {
   },
   'bustard': {
     name: 'Great Indian Bustard (Godawan)',
-    imageUrl: 'https://images.unsplash.com/photo-1536514498073-50e69d39c6cf?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ardeotis_nigriceps,_Desert_National_Park,_Rajasthan,_India_1.jpg?width=800',
   },
   'default': {
     name: 'Avian Wildlife of India',
