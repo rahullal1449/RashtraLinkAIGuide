@@ -5,6 +5,7 @@ services:
     plan: free
     buildCommand: npm install && npm run build --workspace=server
     startCommand: npm run start --workspace=server
+    healthCheckPath: /api/health
     envVars:
       - key: NODE_ENV
         value: production
@@ -14,10 +15,14 @@ services:
         sync: false
       - key: JWT_SECRET
         generateValue: true
-      - key: JWT_EXPIRE
+      - key: JWT_EXPIRES_IN
         value: 7d
       - key: CLIENT_URL
         value: https://rashtralink.vercel.app
+      - key: AI_PROVIDER
+        value: mock
+      - key: GEMINI_API_KEY
+        sync: false
       - key: ADMIN_NAME
         value: Chief Curator
       - key: ADMIN_EMAIL

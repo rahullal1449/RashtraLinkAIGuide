@@ -4,7 +4,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://rashtralink-api.onrender.com/api/$1"
+      "destination": "https://rashtralink-server.onrender.com/api/$1"
     },
     {
       "source": "/(.*)",
