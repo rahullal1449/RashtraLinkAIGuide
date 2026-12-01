@@ -1,5 +1,5 @@
 import React from 'react';
-import { render, screen } from '@testing-library/react';
+import { render, screen, waitFor } from '@testing-library/react';
 import { describe, it, expect } from 'vitest';
 import { BrowserRouter } from 'react-router-dom';
 import { ThemeProvider } from '../contexts/ThemeContext';
@@ -14,6 +14,7 @@ import { Header } from '../components/common/Header';
 import { Footer } from '../components/common/Footer';
 import { TopicHub } from '../pages/TopicHub';
 import { NotFound } from '../pages/NotFound';
+import { Home } from '../pages/Home';
 
 // Helper wrapper with Router and Contexts
 const renderWithProviders = (ui) => {
@@ -127,5 +128,19 @@ describe('Frontend UI Components & Pages', () => {
     expect(screen.getByText('Error 404')).toBeInTheDocument();
     expect(screen.getByText('Destination Not Found')).toBeInTheDocument();
     expect(screen.getByText('Return Home')).toBeInTheDocument();
+  });
+
+  it('renders Home landing page hero, bento showcase, rotating facts, and accessible landmarks', async () => {
+    renderWithProviders(<Home />);
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/Living Atlas/i);
+    expect(screen.getByRole('search')).toBeInTheDocument();
+    expect(screen.getByRole('region', { name: /Incredible India iconic landmarks showcase/i })).toBeInTheDocument();
+    expect(screen.getByText(/One Platform, Six Ways to Explore India/i)).toBeInTheDocument();
+    expect(screen.getByText(/GeoGuesser: India Edition/i)).toBeInTheDocument();
+    expect(screen.getByText(/UNESCO World Heritage Explorer/i)).toBeInTheDocument();
+    expect(screen.getByText(/Explore All 26 Destinations/i)).toBeInTheDocument();
+    await waitFor(() => {
+      expect(screen.getByText('Andhra Pradesh')).toBeInTheDocument();
+    });
   });
 });

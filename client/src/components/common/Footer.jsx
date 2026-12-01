@@ -30,7 +30,8 @@ export const Footer = () => {
               <li><Link to="/states" className="hover:text-saffron-400 transition-colors">28 Indian States</Link></li>
               <li><Link to="/states?type=union_territory" className="hover:text-saffron-400 transition-colors">8 Union Territories</Link></li>
               <li><Link to="/map" className="hover:text-saffron-400 transition-colors">Interactive India Map</Link></li>
-              <li><Link to="/destinations" className="hover:text-saffron-400 transition-colors">Monuments & Heritage</Link></li>
+              <li><Link to="/unesco-heritage" className="hover:text-saffron-400 transition-colors">UNESCO Heritage (43)</Link></li>
+              <li><Link to="/destinations" className="hover:text-saffron-400 transition-colors">Monuments & Landmarks</Link></li>
               <li><Link to="/festivals" className="hover:text-saffron-400 transition-colors">Festivals Calendar</Link></li>
               <li><Link to="/compare" className="hover:text-saffron-400 transition-colors">State Comparison Tool</Link></li>
             </ul>
@@ -40,10 +41,12 @@ export const Footer = () => {
           <div className="space-y-3">
             <h3 className="text-xs font-semibold uppercase tracking-wider text-white">Learning Hub</h3>
             <ul className="space-y-2 text-sm">
-              <li><Link to="/learning" className="hover:text-saffron-400 transition-colors">Study Paths</Link></li>
+              <li><Link to="/learning" className="hover:text-saffron-400 transition-colors">Study Paths & Audio</Link></li>
+              <li><Link to="/geo-guesser" className="hover:text-saffron-400 transition-colors">GeoGuesser Game</Link></li>
+              <li><Link to="/history-timeline" className="hover:text-saffron-400 transition-colors">History Timeline</Link></li>
               <li><Link to="/quizzes" className="hover:text-saffron-400 transition-colors">Knowledge Quizzes</Link></li>
               <li><Link to="/flashcards" className="hover:text-saffron-400 transition-colors">Interactive Flashcards</Link></li>
-              <li><Link to="/trip-planner" className="hover:text-saffron-400 transition-colors">Itinerary Planner</Link></li>
+              <li><Link to="/trip-planner" className="hover:text-saffron-400 transition-colors">AI Itinerary Planner</Link></li>
               <li><Link to="/ask-india" className="hover:text-saffron-400 transition-colors">AI India Assistant</Link></li>
             </ul>
           </div>

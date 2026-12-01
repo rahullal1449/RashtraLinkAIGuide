@@ -31,8 +31,8 @@ export const INDIA_CAROUSEL_IMAGES = [
     region: 'North India',
     category: 'Spiritual Heritage',
     description: 'One of the world’s oldest continuously inhabited living cities, where the evening Ganga Aarti illuminating Dashashwamedh Ghat creates an immortal spiritual atmosphere.',
-    imageUrl: 'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1600&q=85',
-    fallbackUrl: 'https://images.unsplash.com/photo-1571536802807-30451e3955d8?auto=format&fit=crop&w=1600&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kashi_Vishwanath.jpg?width=1600',
+    fallbackUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Varanasi_ghat.jpg?width=1600',
   },
   {
     id: 3,
@@ -131,7 +131,7 @@ export const INDIA_CAROUSEL_IMAGES = [
     category: 'Dravidian Architecture',
     description: 'Historic temple complex on the Vaigai river featuring 14 monumental multi-tiered gateway towers (Gopurams) adorned with thousands of vibrant painted sculptures.',
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg?width=1600',
-    fallbackUrl: 'https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=1600&q=80',
+    fallbackUrl: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1600&q=80',
   },
   {
     id: 12,
@@ -240,14 +240,19 @@ export const INDIA_CAROUSEL_IMAGES = [
     region: 'West India',
     category: 'Ancient Rock Architecture',
     description: 'Cave 16 (Kailasa temple), the largest single monolithic rock excavation on Earth, carved from top to bottom out of a single basalt cliff face by Rashtrakuta artisans.',
-    imageUrl: 'https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=1600&q=85',
-    fallbackUrl: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1600&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Brahma_at_Kailasha_temple_of_Ellora.jpg?width=1600',
+    fallbackUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ajanta_(63).jpg?width=1600',
   },
 ];
 
 export const IndiaCarousel = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [isPlaying, setIsPlaying] = useState(true);
+  const [isPlaying, setIsPlaying] = useState(() => {
+    if (typeof window !== 'undefined' && window.matchMedia) {
+      return !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    }
+    return true;
+  });
   const timerRef = useRef(null);
   const total = INDIA_CAROUSEL_IMAGES.length;
 
@@ -268,45 +273,62 @@ export const IndiaCarousel = () => {
     if (isPlaying) {
       timerRef.current = setInterval(() => {
         nextSlide();
-      }, 4200);
+      }, 4500);
     }
     return () => {
       if (timerRef.current) clearInterval(timerRef.current);
     };
   }, [isPlaying, currentIndex]);
 
-  // Keyboard navigation
-  useEffect(() => {
-    const handleKeyDown = (e) => {
-      if (e.key === 'ArrowRight') nextSlide();
-      if (e.key === 'ArrowLeft') prevSlide();
-    };
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, []);
+  // Scoped keyboard navigation inside carousel (does not hijack arrow keys in page search inputs)
+  const handleCarouselKeyDown = (e) => {
+    if (e.key === 'ArrowRight') {
+      e.preventDefault();
+      nextSlide();
+    } else if (e.key === 'ArrowLeft') {
+      e.preventDefault();
+      prevSlide();
+    }
+  };
 
   const current = INDIA_CAROUSEL_IMAGES[currentIndex];
 
   return (
     <div
-      className="relative rounded-3xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-2xl bg-slate-950 text-white select-none group"
+      role="region"
+      aria-roledescription="carousel"
+      aria-label="Incredible India iconic landmarks showcase"
+      tabIndex={0}
+      onKeyDown={handleCarouselKeyDown}
+      className="relative rounded-3xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-2xl bg-slate-950 text-white select-none group focus-visible:outline focus-visible:outline-2 focus-visible:outline-saffron-500"
       onMouseEnter={() => setIsPlaying(false)}
-      onMouseLeave={() => setIsPlaying(true)}
+      onMouseLeave={() => {
+        if (!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+          setIsPlaying(true);
+        }
+      }}
     >
       {/* Background Image with Cinematic Zoom and Fade */}
-      <div className="relative h-[420px] sm:h-[480px] md:h-[540px] w-full overflow-hidden">
+      <div className="pointer-events-none relative z-0 h-[400px] sm:h-[460px] md:h-[520px] w-full overflow-hidden bg-slate-950">
         {INDIA_CAROUSEL_IMAGES.map((item, index) => {
           const isActive = index === currentIndex;
+          const isPrimaryLcp = index === 0;
           return (
             <div
               key={item.id}
-              className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
+              aria-hidden={!isActive}
+              className={`absolute inset-0 bg-slate-950 transition-opacity duration-500 ease-in-out ${
                 isActive ? 'opacity-100 z-10' : 'opacity-0 z-0 pointer-events-none'
               }`}
             >
               <img
                 src={item.imageUrl}
-                alt={item.title}
+                alt={`${item.title} in ${item.state}`}
+                width={1600}
+                height={900}
+                {...({ fetchpriority: isPrimaryLcp ? 'high' : 'low' })}
+                loading={isPrimaryLcp ? 'eager' : 'lazy'}
+                decoding={isPrimaryLcp ? 'sync' : 'async'}
                 onError={(e) => {
                   if (item.fallbackUrl && e.target.src !== item.fallbackUrl) {
                     e.target.src = item.fallbackUrl;
@@ -318,21 +340,20 @@ export const IndiaCarousel = () => {
                 className={`w-full h-full object-cover transform transition-transform duration-[6000ms] ease-out ${
                   isActive ? 'scale-105' : 'scale-100'
                 }`}
-                loading={index < 3 ? 'eager' : 'lazy'}
               />
               {/* Multilayered Gradient Sheen for Readability */}
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/45 to-black/30" />
-              <div className="absolute inset-0 bg-gradient-to-r from-slate-950/80 via-transparent to-slate-950/40" />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/45 to-black/30" />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-slate-950/80 via-transparent to-slate-950/40" />
             </div>
           );
         })}
       </div>
 
       {/* Top Banner Bar with Category Badge & Controls */}
-      <div className="absolute top-4 sm:top-6 left-4 sm:left-6 right-4 sm:right-6 z-20 flex items-center justify-between">
-        <div className="flex items-center space-x-2">
+      <div className="absolute top-4 sm:top-6 left-4 sm:left-6 right-4 sm:right-6 z-30 flex items-center justify-between pointer-events-none">
+        <div className="flex items-center space-x-2 pointer-events-auto">
           <span className="px-3 py-1 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider bg-saffron-600/90 text-white shadow-md backdrop-blur-md flex items-center space-x-1.5 border border-saffron-400/30">
-            <Sparkles className="w-3.5 h-3.5" />
+            <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
             <span>Incredible India Discovery</span>
           </span>
           <span className="hidden sm:inline-block px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-white/15 backdrop-blur-md text-slate-200 border border-white/20">
@@ -341,54 +362,59 @@ export const IndiaCarousel = () => {
         </div>
 
         {/* Counter Badge & Play/Pause */}
-        <div className="flex items-center space-x-2">
+        <div className="flex items-center space-x-2 pointer-events-auto">
           <button
+            type="button"
             onClick={() => setIsPlaying(!isPlaying)}
+            aria-label={isPlaying ? 'Pause landmark slideshow' : 'Resume landmark slideshow'}
+            aria-pressed={isPlaying}
             title={isPlaying ? 'Pause Autoplay' : 'Resume Autoplay'}
-            className="p-2 rounded-full bg-black/40 hover:bg-black/60 backdrop-blur-md border border-white/20 text-white/90 hover:text-white transition-all transform hover:scale-110"
+            className="p-2 rounded-full bg-black/50 hover:bg-black/70 backdrop-blur-md border border-white/20 text-white/90 hover:text-white transition-all transform hover:scale-110"
           >
-            {isPlaying ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
+            {isPlaying ? <Pause className="w-3.5 h-3.5" aria-hidden="true" /> : <Play className="w-3.5 h-3.5" aria-hidden="true" />}
           </button>
 
-          <div className="px-3 py-1 rounded-full text-xs font-mono font-bold bg-black/40 backdrop-blur-md border border-white/20 text-white shadow-inner">
+          <div className="px-3 py-1 rounded-full text-xs font-mono font-bold bg-black/50 backdrop-blur-md border border-white/20 text-white shadow-inner">
             <span className="text-saffron-400">{String(currentIndex + 1).padStart(2, '0')}</span>
             <span className="text-slate-400 mx-1">/</span>
-            <span className="text-slate-400">{String(total).padStart(2, '0')}</span>
+            <span className="text-slate-300">{String(total).padStart(2, '0')}</span>
           </div>
         </div>
       </div>
 
       {/* Center Left/Right Arrow Navigation */}
       <button
+        type="button"
         onClick={prevSlide}
-        aria-label="Previous Slide"
-        className="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-20 p-2.5 sm:p-3 rounded-full bg-black/40 hover:bg-saffron-600 backdrop-blur-md border border-white/20 text-white shadow-lg transition-all transform hover:scale-110 active:scale-95 group/btn"
+        aria-label="Previous landmark slide"
+        className="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-30 p-2.5 sm:p-3 rounded-full bg-black/50 hover:bg-saffron-600 backdrop-blur-md border border-white/25 text-white shadow-lg transition-colors cursor-pointer group/btn"
       >
-        <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6 group-hover/btn:-translate-x-0.5 transition-transform" />
+        <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6" aria-hidden="true" />
       </button>
 
       <button
+        type="button"
         onClick={nextSlide}
-        aria-label="Next Slide"
-        className="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-20 p-2.5 sm:p-3 rounded-full bg-black/40 hover:bg-saffron-600 backdrop-blur-md border border-white/20 text-white shadow-lg transition-all transform hover:scale-110 active:scale-95 group/btn"
+        aria-label="Next landmark slide"
+        className="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-30 p-2.5 sm:p-3 rounded-full bg-black/50 hover:bg-saffron-600 backdrop-blur-md border border-white/25 text-white shadow-lg transition-colors cursor-pointer group/btn"
       >
-        <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6 group-hover/btn:translate-x-0.5 transition-transform" />
+        <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6" aria-hidden="true" />
       </button>
 
       {/* Bottom Content Overlay with Caption, State Tag, and CTA */}
-      <div className="absolute bottom-0 left-0 right-0 z-20 p-4 sm:p-8 space-y-4">
-        <div className="max-w-3xl space-y-2">
+      <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-20 px-14 pb-4 pt-4 sm:px-20 sm:pb-8 sm:pt-6 space-y-4">
+        <div className="max-w-3xl space-y-2 pointer-events-auto">
           {/* Location breadcrumb */}
           <div className="flex items-center space-x-2 text-xs text-saffron-300 font-semibold tracking-wide">
-            <MapPin className="w-3.5 h-3.5 text-saffron-400 flex-shrink-0" />
+            <MapPin className="w-3.5 h-3.5 text-saffron-400 flex-shrink-0" aria-hidden="true" />
             <span>{current.state}</span>
             <span className="text-slate-500">•</span>
             <span className="text-slate-300">{current.region}</span>
           </div>
 
-          <h3 className="text-xl sm:text-3xl md:text-4xl font-extrabold tracking-tight text-white drop-shadow-md">
+          <p className="text-xl sm:text-3xl md:text-4xl font-extrabold tracking-tight text-white drop-shadow-md">
             {current.title}
-          </h3>
+          </p>
 
           <p className="text-xs sm:text-sm text-slate-200 line-clamp-2 max-w-2xl leading-relaxed drop-shadow">
             {current.description}
@@ -399,26 +425,30 @@ export const IndiaCarousel = () => {
               to={`/states/${current.stateSlug}`}
               className="px-4 py-2 rounded-xl text-xs font-bold text-slate-950 bg-gradient-to-r from-saffron-400 via-amber-400 to-yellow-400 hover:from-saffron-500 hover:to-amber-500 shadow-md transition-all flex items-center space-x-1.5 transform hover:scale-105"
             >
-              <Compass className="w-4 h-4 text-slate-900" />
+              <Compass className="w-4 h-4 text-slate-900" aria-hidden="true" />
               <span>Explore {current.state} Guide</span>
-              <ArrowRight className="w-3.5 h-3.5" />
+              <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
             </Link>
 
             <Link
               to="/destinations"
               className="px-3.5 py-2 rounded-xl text-xs font-semibold text-white bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/25 transition-all"
             >
-              All 25 Destinations →
+              All 26 Destinations →
             </Link>
           </div>
         </div>
 
         {/* Thumbnail Preview Dots at Bottom */}
-        <div className="pt-3 border-t border-white/10 flex items-center justify-between">
-          <div className="flex items-center space-x-1.5 overflow-x-auto py-1 max-w-full no-scrollbar">
+        <div className="pt-3 border-t border-white/10 flex items-center justify-between pointer-events-auto">
+          <div className="flex items-center space-x-1.5 overflow-x-auto py-1 max-w-full no-scrollbar" role="tablist" aria-label="Choose a landmark slide">
             {INDIA_CAROUSEL_IMAGES.map((item, idx) => (
               <button
                 key={item.id}
+                type="button"
+                role="tab"
+                aria-selected={idx === currentIndex}
+                aria-label={`Slide ${idx + 1}: ${item.title} (${item.state})`}
                 onClick={() => goToSlide(idx)}
                 title={`${item.title} (${item.state})`}
                 className={`transition-all rounded-full ${
@@ -430,8 +460,8 @@ export const IndiaCarousel = () => {
             ))}
           </div>
 
-          <span className="text-[11px] text-slate-400 hidden sm:inline-block font-medium">
-            21 Iconic Landmarks across India • Auto-looping
+          <span className="text-[11px] text-slate-300 hidden sm:inline-block font-medium">
+            21 Iconic Landmarks across India • Hover to pause
           </span>
         </div>
       </div>

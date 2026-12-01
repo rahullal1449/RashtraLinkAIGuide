@@ -107,9 +107,26 @@ const handleOfflineFallback = (endpoint, options = {}) => {
   if (cleanEndpoint === '/destinations') {
     const stateSlug = urlParams.get('stateSlug');
     const category = urlParams.get('category');
+    const search = (urlParams.get('search') || '').trim().toLowerCase();
+    const featured = urlParams.get('featured');
+    const limitParam = parseInt(urlParams.get('limit') || '0', 10);
+
     let results = [...destinationsData];
     if (stateSlug) results = results.filter((d) => d.stateSlug === stateSlug.toLowerCase());
-    if (category) results = results.filter((d) => d.category === category);
+    if (category && category !== 'all') results = results.filter((d) => d.category === category);
+    if (featured === 'true') results = results.filter((d) => d.isFeatured);
+    if (search) {
+      results = results.filter(
+        (d) =>
+          d.name.toLowerCase().includes(search) ||
+          (d.city && d.city.toLowerCase().includes(search)) ||
+          (d.stateName && d.stateName.toLowerCase().includes(search)) ||
+          (d.description && d.description.toLowerCase().includes(search))
+      );
+    }
+    if (limitParam > 0) {
+      results = results.slice(0, limitParam);
+    }
 
     return { success: true, data: results };
   }

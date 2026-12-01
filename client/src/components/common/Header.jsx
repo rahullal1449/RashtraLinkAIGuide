@@ -95,7 +95,7 @@ export const Header = () => {
                 <span className="font-extrabold text-base sm:text-lg tracking-tight bg-gradient-to-r from-[#E65100] via-[#1E3A8A] to-[#138808] dark:from-[#FFA726] dark:via-blue-300 dark:to-[#4ADE80] bg-clip-text text-transparent group-hover:opacity-95">
                   RashtraLink
                 </span>
-                <span className="text-[10px] font-bold px-1.5 py-0.2 rounded-full bg-saffron-100 dark:bg-saffron-950 text-saffron-800 dark:text-saffron-300 border border-saffron-200 dark:border-saffron-800 shadow-xs">
+                <span className="hidden sm:inline-block text-[10px] font-bold px-1.5 py-0.2 rounded-full bg-saffron-100 dark:bg-saffron-950 text-saffron-800 dark:text-saffron-300 border border-saffron-200 dark:border-saffron-800 shadow-xs">
                   AI GUIDE
                 </span>
               </div>
@@ -114,7 +114,7 @@ export const Header = () => {
                 <Link
                   key={link.path}
                   to={link.path}
-                  className={`nav-pill-item relative group px-2.5 xl:px-3 py-1.5 rounded-xl text-xs font-bold transition-all duration-200 flex items-center space-x-1.5 ${
+                  className={`nav-pill-item relative group px-2 xl:px-2.5 py-1.5 rounded-xl text-xs font-bold transition-all duration-200 flex items-center space-x-1.5 ${
                     active
                       ? 'bg-gradient-to-r from-saffron-600 to-amber-600 text-white shadow-md shadow-saffron-600/30 border border-saffron-400/50'
                       : 'text-slate-700 dark:text-slate-200 hover:bg-gradient-to-r hover:from-saffron-500 hover:to-amber-500 hover:text-white dark:hover:text-white hover:shadow-lg hover:shadow-saffron-500/25'
@@ -128,7 +128,7 @@ export const Header = () => {
                   <span>{link.name}</span>
                   {link.badge && (
                     <span
-                      className={`text-[9px] px-1.5 py-0.2 rounded-full font-bold transition-colors ${
+                      className={`hidden 2xl:inline-block text-[9px] px-1.5 py-0.2 rounded-full font-bold transition-colors ${
                         active
                           ? 'bg-white/25 text-white'
                           : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 group-hover:bg-white/20 group-hover:text-white'
@@ -299,7 +299,7 @@ export const Header = () => {
                 )}
               </div>
             ) : (
-              <div className="flex items-center space-x-1 sm:space-x-1.5 flex-shrink-0">
+              <div className="hidden sm:flex items-center space-x-1 sm:space-x-1.5 flex-shrink-0">
                 <Link
                   to="/login"
                   className="px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-700 dark:text-slate-200 hover:text-saffron-600 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
@@ -357,7 +357,7 @@ export const Header = () => {
             );
           })}
 
-          <div className="pt-2 border-t border-slate-100 dark:border-slate-800">
+          <div className="pt-2 border-t border-slate-100 dark:border-slate-800 space-y-2">
             <Link
               to="/ask-india"
               onClick={() => setMobileMenuOpen(false)}
@@ -366,6 +366,25 @@ export const Header = () => {
               <Sparkles className="w-4 h-4 text-amber-200" />
               <span>Ask India AI Guide</span>
             </Link>
+
+            {!isAuthenticated && (
+              <div className="grid grid-cols-2 gap-2 sm:hidden">
+                <Link
+                  to="/login"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="py-2 rounded-xl text-xs font-bold text-center text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
+                >
+                  Log In
+                </Link>
+                <Link
+                  to="/register"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="py-2 rounded-xl text-xs font-bold text-center text-white bg-slate-900 dark:bg-white dark:text-slate-900 transition-colors"
+                >
+                  Sign Up
+                </Link>
+              </div>
+            )}
           </div>
         </div>
       )}

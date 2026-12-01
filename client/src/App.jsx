@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, lazy, Suspense } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { ThemeProvider } from './contexts/ThemeContext';
 import { AuthProvider, useAuth } from './contexts/AuthContext';
@@ -8,39 +8,44 @@ import { Header } from './components/common/Header';
 import { Footer } from './components/common/Footer';
 import { LoadingSpinner } from './components/common/LoadingSpinner';
 
-// Pages
+// Eagerly loaded landing page & lightweight fallback
 import { Home } from './pages/Home';
-import { About } from './pages/About';
-import { IndiaOverview } from './pages/IndiaOverview';
-import { StatesDirectory } from './pages/StatesDirectory';
-import { StateProfile } from './pages/StateProfile';
-import { InteractiveMap } from './pages/InteractiveMap';
-import { Destinations } from './pages/Destinations';
-import { DestinationDetail } from './pages/DestinationDetail';
-import { Festivals } from './pages/Festivals';
-import { Personalities } from './pages/Personalities';
-import { TopicHub } from './pages/TopicHub';
-import { CompareStates } from './pages/CompareStates';
-import { TripPlanner } from './pages/TripPlanner';
-import { LearningHub } from './pages/LearningHub';
-import { QuizList } from './pages/QuizList';
-import { QuizPlayer } from './pages/QuizPlayer';
-import { Flashcards } from './pages/Flashcards';
-import { GeoGuesser } from './pages/GeoGuesser';
-import { UnescoExplorer } from './pages/UnescoExplorer';
-import { HistoryTimeline } from './pages/HistoryTimeline';
-import { GlobalSearch } from './pages/GlobalSearch';
-import { AskIndiaAI } from './pages/AskIndiaAI';
-import { Profile } from './pages/Profile';
-import { AdminDashboard } from './pages/AdminDashboard';
-import { Login } from './pages/Login';
-import { Register } from './pages/Register';
-import { ForgotPassword } from './pages/ForgotPassword';
-import { ResetPassword } from './pages/ResetPassword';
-import { Contact } from './pages/Contact';
-import { PrivacyPolicy } from './pages/PrivacyPolicy';
-import { Terms } from './pages/Terms';
 import { NotFound } from './pages/NotFound';
+
+// Route-level code splitting for heavy modules (Maps, Charts, Games, Explorer archives)
+const lazyNamed = (loader, exportName) =>
+  lazy(() => loader().then((mod) => ({ default: mod[exportName] })));
+
+const About = lazyNamed(() => import('./pages/About'), 'About');
+const IndiaOverview = lazyNamed(() => import('./pages/IndiaOverview'), 'IndiaOverview');
+const StatesDirectory = lazyNamed(() => import('./pages/StatesDirectory'), 'StatesDirectory');
+const StateProfile = lazyNamed(() => import('./pages/StateProfile'), 'StateProfile');
+const InteractiveMap = lazyNamed(() => import('./pages/InteractiveMap'), 'InteractiveMap');
+const Destinations = lazyNamed(() => import('./pages/Destinations'), 'Destinations');
+const DestinationDetail = lazyNamed(() => import('./pages/DestinationDetail'), 'DestinationDetail');
+const Festivals = lazyNamed(() => import('./pages/Festivals'), 'Festivals');
+const Personalities = lazyNamed(() => import('./pages/Personalities'), 'Personalities');
+const TopicHub = lazyNamed(() => import('./pages/TopicHub'), 'TopicHub');
+const CompareStates = lazyNamed(() => import('./pages/CompareStates'), 'CompareStates');
+const TripPlanner = lazyNamed(() => import('./pages/TripPlanner'), 'TripPlanner');
+const LearningHub = lazyNamed(() => import('./pages/LearningHub'), 'LearningHub');
+const QuizList = lazyNamed(() => import('./pages/QuizList'), 'QuizList');
+const QuizPlayer = lazyNamed(() => import('./pages/QuizPlayer'), 'QuizPlayer');
+const Flashcards = lazyNamed(() => import('./pages/Flashcards'), 'Flashcards');
+const GeoGuesser = lazyNamed(() => import('./pages/GeoGuesser'), 'GeoGuesser');
+const UnescoExplorer = lazyNamed(() => import('./pages/UnescoExplorer'), 'UnescoExplorer');
+const HistoryTimeline = lazyNamed(() => import('./pages/HistoryTimeline'), 'HistoryTimeline');
+const GlobalSearch = lazyNamed(() => import('./pages/GlobalSearch'), 'GlobalSearch');
+const AskIndiaAI = lazyNamed(() => import('./pages/AskIndiaAI'), 'AskIndiaAI');
+const Profile = lazyNamed(() => import('./pages/Profile'), 'Profile');
+const AdminDashboard = lazyNamed(() => import('./pages/AdminDashboard'), 'AdminDashboard');
+const Login = lazyNamed(() => import('./pages/Login'), 'Login');
+const Register = lazyNamed(() => import('./pages/Register'), 'Register');
+const ForgotPassword = lazyNamed(() => import('./pages/ForgotPassword'), 'ForgotPassword');
+const ResetPassword = lazyNamed(() => import('./pages/ResetPassword'), 'ResetPassword');
+const Contact = lazyNamed(() => import('./pages/Contact'), 'Contact');
+const PrivacyPolicy = lazyNamed(() => import('./pages/PrivacyPolicy'), 'PrivacyPolicy');
+const Terms = lazyNamed(() => import('./pages/Terms'), 'Terms');
 
 // Scroll to top helper on route navigation
 const ScrollToTop = () => {
@@ -98,9 +103,22 @@ export const App = () => {
         <Router>
           <ScrollToTop />
           <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 font-sans transition-colors duration-200">
+            <a
+              href="#main-content"
+              className="visually-hidden fixed top-3 left-3 z-[100] px-4 py-2 rounded-xl bg-saffron-600 text-white text-xs font-bold shadow-lg"
+            >
+              Skip to main content
+            </a>
             <Header />
-            <main className="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-              <Routes>
+            <main id="main-content" tabIndex={-1} className="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 focus:outline-none">
+              <Suspense
+                fallback={
+                  <div className="min-h-[60vh] flex items-center justify-center">
+                    <LoadingSpinner size="lg" message="Loading India archives..." />
+                  </div>
+                }
+              >
+                <Routes>
                 {/* Public General & Exploration */}
                 <Route path="/" element={<Home />} />
                 <Route path="/about" element={<About />} />
@@ -225,6 +243,7 @@ export const App = () => {
                 {/* 404 Catch-All */}
                 <Route path="*" element={<NotFound />} />
               </Routes>
+              </Suspense>
             </main>
             <Footer />
           </div>

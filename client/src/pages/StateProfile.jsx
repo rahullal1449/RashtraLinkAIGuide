@@ -996,7 +996,7 @@ export const StateProfile = () => {
                     Explore curated cultural destinations across {state.name} in the National Destinations portal.
                   </p>
                   <Link to="/destinations" className="inline-block mt-2 text-xs font-bold text-saffron-600 hover:underline">
-                    Browse All 25 Destinations →
+                    Browse All 26 Destinations →
                   </Link>
                 </div>
               )}
